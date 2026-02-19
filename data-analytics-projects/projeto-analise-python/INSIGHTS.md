@@ -1,0 +1,3 @@
+- Top 3 sistemas por volume: BI/Analytics (129), E-commerce (120), Data Pipeline (102).
+- Maiores MTTR médio: Rede/VPN (146.3 min), Data Pipeline (136.3 min), E-commerce (126.8 min).
+- Prioridades com maior % SLA estourado: P1 (100.0%), P2 (0.0%).

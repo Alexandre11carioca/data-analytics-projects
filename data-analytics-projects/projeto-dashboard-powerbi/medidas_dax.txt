@@ -1,0 +1,18 @@
+-- projeto-dashboard-powerbi/medidas_dax.txt
+-- Crie estas medidas no Power BI (Modeling > New measure)
+
+Total Incidentes = COUNTROWS(incidentes)
+
+Incidentes Resolvidos = CALCULATE([Total Incidentes], incidentes[status] = "Resolvido")
+
+MTTR (min) = AVERAGEX(FILTER(incidentes, incidentes[status] = "Resolvido"), incidentes[tempo_resolucao_min])
+
+% SLA Estourado =
+DIVIDE(
+  CALCULATE(SUM(incidentes[sla_estourado]), incidentes[status] = "Resolvido"),
+  CALCULATE(COUNTROWS(incidentes), incidentes[status] = "Resolvido")
+)
+
+Impacto Total = SUM(incidentes[impacto])
+
+Impacto Médio = AVERAGE(incidentes[impacto])

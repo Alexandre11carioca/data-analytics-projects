@@ -1,0 +1,801 @@
+id,data_abertura,sistema,tipo_incidente,prioridade,status,tempo_resolucao_min,sla_min,sla_estourado,time_responsavel,canal_deteccao,data_fechamento,impacto
+1,2025-07-02 03:13:50,CRM,Indisponibilidade,P4,Resolvido,40,720,0,Operações,Service Desk,2025-07-02 03:53:50,1
+2,2025-07-02 05:32:59,BI/Analytics,Fila/Backlog,P2,Em andamento,138,240,0,Engenharia,Service Desk,,3
+3,2025-07-02 12:15:12,Email,Timeout,P3,Resolvido,61,480,0,Operações,Service Desk,2025-07-02 13:16:12,2
+4,2025-07-02 15:23:55,ERP,Fila/Backlog,P3,Em andamento,78,480,0,Operações,Prometheus,,2
+5,2025-07-02 16:59:35,BI/Analytics,Erro de autenticação,P2,Em andamento,140,240,0,Operações,Service Desk,,3
+6,2025-07-02 19:43:44,BI/Analytics,Falha de Job,P2,Resolvido,133,240,0,Dados,Service Desk,2025-07-02 21:56:44,3
+7,2025-07-03 07:12:48,CRM,Erro 5xx,P4,Resolvido,40,720,0,Engenharia,Grafana Alert,2025-07-03 07:52:48,1
+8,2025-07-03 20:30:04,Email,Timeout,P2,Resolvido,115,240,0,Dados,Grafana Alert,2025-07-03 22:25:04,3
+9,2025-07-04 05:35:50,ERP,Erro de autenticação,P3,Resolvido,74,480,0,Engenharia,Zabbix,2025-07-04 06:49:50,2
+10,2025-07-05 03:18:54,BI/Analytics,Indisponibilidade,P3,Aguardando fornecedor,69,480,0,Engenharia,Grafana Alert,,2
+11,2025-07-05 04:00:32,Rede/VPN,Fila/Backlog,P2,Resolvido,169,240,0,Produto,Cliente,2025-07-05 06:49:32,3
+12,2025-07-05 12:42:34,Rede/VPN,Indisponibilidade,P3,Aguardando fornecedor,92,480,0,Dados,Synthetic Monitor,,2
+13,2025-07-05 21:45:07,ERP,Incidente de Rede,P3,Resolvido,79,480,0,Engenharia,Service Desk,2025-07-05 23:04:07,2
+14,2025-07-06 00:20:09,BI/Analytics,Fila/Backlog,P2,Resolvido,153,240,0,Produto,Prometheus,2025-07-06 02:53:09,3
+15,2025-07-06 03:07:54,ERP,Erro 5xx,P4,Resolvido,42,720,0,Engenharia,Service Desk,2025-07-06 03:49:54,1
+16,2025-07-06 06:27:38,E-commerce,Erro de autenticação,P2,Resolvido,190,240,0,Engenharia,Service Desk,2025-07-06 09:37:38,3
+17,2025-07-06 06:58:19,E-commerce,Fila/Backlog,P1,Resolvido,297,180,1,Operações,Prometheus,2025-07-06 11:55:19,5
+18,2025-07-06 18:25:03,Email,Erro 5xx,P3,Resolvido,65,480,0,Produto,Cliente,2025-07-06 19:30:03,2
+19,2025-07-06 19:45:51,E-commerce,Erro 5xx,P4,Resolvido,44,720,0,Operações,Zabbix,2025-07-06 20:29:51,1
+20,2025-07-08 03:35:37,BI/Analytics,Erro de autenticação,P1,Aguardando fornecedor,264,180,1,Engenharia,Zabbix,,5
+21,2025-07-08 09:40:50,Rede/VPN,Erro 5xx,P2,Resolvido,165,240,0,Produto,Zabbix,2025-07-08 12:25:50,3
+22,2025-07-08 12:17:03,ERP,Falha de Job,P3,Resolvido,75,480,0,Engenharia,Zabbix,2025-07-08 13:32:03,2
+23,2025-07-09 01:10:13,ERP,Indisponibilidade,P3,Resolvido,90,480,0,Produto,Cliente,2025-07-09 02:40:13,2
+24,2025-07-09 03:41:58,ERP,Falha de Job,P1,Resolvido,275,180,1,Engenharia,Grafana Alert,2025-07-09 08:16:58,5
+25,2025-07-09 15:28:35,Data Pipeline,Erro 5xx,P2,Em andamento,167,240,0,Operações,Prometheus,,3
+26,2025-07-09 16:18:47,Email,Fila/Backlog,P3,Resolvido,60,480,0,Dados,Grafana Alert,2025-07-09 17:18:47,2
+27,2025-07-10 15:42:27,E-commerce,Lentidão,P2,Resolvido,156,240,0,Produto,Grafana Alert,2025-07-10 18:18:27,3
+28,2025-07-11 02:04:08,Email,Erro de autenticação,P2,Resolvido,117,240,0,Operações,Prometheus,2025-07-11 04:01:08,3
+29,2025-07-11 03:53:57,ERP,Falha de Job,P2,Resolvido,139,240,0,Operações,Zabbix,2025-07-11 06:12:57,3
+30,2025-07-11 09:21:43,Email,Erro 5xx,P3,Resolvido,61,480,0,Operações,Service Desk,2025-07-11 10:22:43,2
+31,2025-07-11 10:03:44,BI/Analytics,Lentidão,P3,Em andamento,101,480,0,Produto,Zabbix,,2
+32,2025-07-12 10:14:48,Email,Fila/Backlog,P4,Resolvido,36,720,0,Engenharia,Service Desk,2025-07-12 10:50:48,1
+33,2025-07-12 15:12:49,Rede/VPN,Lentidão,P3,Resolvido,80,480,0,Dados,Prometheus,2025-07-12 16:32:49,2
+34,2025-07-13 01:19:25,Email,Erro 5xx,P3,Resolvido,61,480,0,Engenharia,Service Desk,2025-07-13 02:20:25,2
+35,2025-07-13 09:13:50,ERP,Erro de autenticação,P4,Resolvido,43,720,0,Engenharia,Cliente,2025-07-13 09:56:50,1
+36,2025-07-13 20:26:29,E-commerce,Fila/Backlog,P3,Aguardando fornecedor,85,480,0,Produto,Zabbix,,2
+37,2025-07-14 12:37:46,E-commerce,Timeout,P3,Resolvido,85,480,0,Engenharia,Zabbix,2025-07-14 14:02:46,2
+38,2025-07-15 04:23:21,Data Pipeline,Timeout,P4,Resolvido,53,720,0,Engenharia,Synthetic Monitor,2025-07-15 05:16:21,1
+39,2025-07-15 19:20:04,Rede/VPN,Falha de Job,P2,Resolvido,157,240,0,Operações,Grafana Alert,2025-07-15 21:57:04,3
+40,2025-07-16 01:40:41,Rede/VPN,Indisponibilidade,P3,Resolvido,87,480,0,Dados,Service Desk,2025-07-16 03:07:41,2
+41,2025-07-16 10:35:58,BI/Analytics,Erro 5xx,P3,Cancelado,69,480,0,Produto,Zabbix,,2
+42,2025-07-16 16:38:07,E-commerce,Indisponibilidade,P1,Resolvido,295,180,1,Engenharia,Prometheus,2025-07-16 21:33:07,5
+43,2025-07-16 18:10:42,Rede/VPN,Indisponibilidade,P3,Resolvido,81,480,0,Dados,Service Desk,2025-07-16 19:31:42,2
+44,2025-07-17 19:29:48,E-commerce,Lentidão,P2,Resolvido,150,240,0,Engenharia,Cliente,2025-07-17 21:59:48,3
+45,2025-07-18 17:04:43,CRM,Fila/Backlog,P2,Resolvido,137,240,0,Operações,Prometheus,2025-07-18 19:21:43,3
+46,2025-07-19 08:58:16,Rede/VPN,Incidente de Rede,P3,Resolvido,89,480,0,Engenharia,Service Desk,2025-07-19 10:27:16,2
+47,2025-07-19 09:17:00,BI/Analytics,Falha de Job,P2,Resolvido,142,240,0,Operações,Service Desk,2025-07-19 11:39:00,3
+48,2025-07-19 18:16:53,Data Pipeline,Timeout,P3,Resolvido,88,480,0,Engenharia,Zabbix,2025-07-19 19:44:53,2
+49,2025-07-20 04:38:26,ERP,Falha de Job,P4,Resolvido,48,720,0,Operações,Prometheus,2025-07-20 05:26:26,1
+50,2025-07-20 13:52:22,Data Pipeline,Lentidão,P3,Resolvido,82,480,0,Engenharia,Prometheus,2025-07-20 15:14:22,2
+51,2025-07-20 14:11:09,ERP,Falha de Job,P2,Resolvido,147,240,0,Dados,Grafana Alert,2025-07-20 16:38:09,3
+52,2025-07-20 14:27:29,BI/Analytics,Incidente de Rede,P2,Resolvido,137,240,0,Operações,Service Desk,2025-07-20 16:44:29,3
+53,2025-07-20 22:32:43,Rede/VPN,Indisponibilidade,P2,Resolvido,164,240,0,Produto,Grafana Alert,2025-07-21 01:16:43,3
+54,2025-07-21 00:17:20,E-commerce,Erro de autenticação,P2,Em andamento,156,240,0,Engenharia,Prometheus,,3
+55,2025-07-21 08:02:05,ERP,Falha de Job,P4,Resolvido,39,720,0,Produto,Service Desk,2025-07-21 08:41:05,1
+56,2025-07-21 08:21:49,E-commerce,Erro de autenticação,P3,Resolvido,77,480,0,Operações,Service Desk,2025-07-21 09:38:49,2
+57,2025-07-21 16:56:57,BI/Analytics,Falha de Job,P2,Resolvido,133,240,0,Operações,Service Desk,2025-07-21 19:09:57,3
+58,2025-07-21 21:23:11,API Gateway,Incidente de Rede,P4,Resolvido,48,720,0,Produto,Service Desk,2025-07-21 22:11:11,1
+59,2025-07-21 21:42:25,Email,Erro de autenticação,P2,Resolvido,122,240,0,Engenharia,Prometheus,2025-07-21 23:44:25,3
+60,2025-07-22 00:16:25,Rede/VPN,Indisponibilidade,P1,Resolvido,305,180,1,Engenharia,Service Desk,2025-07-22 05:21:25,5
+61,2025-07-22 02:17:30,Data Pipeline,Erro 5xx,P2,Em andamento,162,240,0,Operações,Grafana Alert,,3
+62,2025-07-22 09:00:45,E-commerce,Lentidão,P3,Resolvido,79,480,0,Produto,Grafana Alert,2025-07-22 10:19:45,2
+63,2025-07-22 15:36:40,BI/Analytics,Erro de autenticação,P3,Resolvido,71,480,0,Produto,Zabbix,2025-07-22 16:47:40,2
+64,2025-07-22 20:22:46,CRM,Fila/Backlog,P2,Resolvido,125,240,0,Operações,Service Desk,2025-07-22 22:27:46,3
+65,2025-07-22 21:59:25,Data Pipeline,Erro de autenticação,P4,Resolvido,44,720,0,Engenharia,Service Desk,2025-07-22 22:43:25,1
+66,2025-07-22 23:15:36,Rede/VPN,Lentidão,P4,Resolvido,44,720,0,Operações,Prometheus,2025-07-22 23:59:36,1
+67,2025-07-23 01:14:02,Rede/VPN,Erro 5xx,P4,Em andamento,48,720,0,Engenharia,Cliente,,1
+68,2025-07-23 01:29:35,BI/Analytics,Timeout,P2,Resolvido,132,240,0,Dados,Cliente,2025-07-23 03:41:35,3
+69,2025-07-23 04:43:57,E-commerce,Indisponibilidade,P1,Resolvido,297,180,1,Engenharia,Zabbix,2025-07-23 09:40:57,5
+70,2025-07-23 08:42:17,Data Pipeline,Lentidão,P4,Resolvido,56,720,0,Engenharia,Service Desk,2025-07-23 09:38:17,1
+71,2025-07-23 13:21:28,API Gateway,Incidente de Rede,P2,Resolvido,143,240,0,Operações,Grafana Alert,2025-07-23 15:44:28,3
+72,2025-07-23 23:51:43,API Gateway,Indisponibilidade,P3,Em andamento,78,480,0,Operações,Synthetic Monitor,,2
+73,2025-07-24 14:06:32,ERP,Erro de autenticação,P3,Resolvido,83,480,0,Operações,Prometheus,2025-07-24 15:29:32,2
+74,2025-07-24 23:44:51,E-commerce,Lentidão,P2,Resolvido,152,240,0,Engenharia,Prometheus,2025-07-25 02:16:51,3
+75,2025-07-25 10:11:18,CRM,Indisponibilidade,P3,Resolvido,68,480,0,Engenharia,Grafana Alert,2025-07-25 11:19:18,2
+76,2025-07-25 13:38:12,CRM,Erro de autenticação,P4,Resolvido,48,720,0,Operações,Prometheus,2025-07-25 14:26:12,1
+77,2025-07-25 15:00:06,API Gateway,Fila/Backlog,P3,Resolvido,78,480,0,Operações,Service Desk,2025-07-25 16:18:06,2
+78,2025-07-25 18:20:22,Data Pipeline,Lentidão,P3,Resolvido,95,480,0,Operações,Grafana Alert,2025-07-25 19:55:22,2
+79,2025-07-25 23:54:05,Rede/VPN,Indisponibilidade,P4,Resolvido,50,720,0,Engenharia,Prometheus,2025-07-26 00:44:05,1
+80,2025-07-26 04:32:59,API Gateway,Lentidão,P3,Aguardando fornecedor,77,480,0,Engenharia,Service Desk,,2
+81,2025-07-26 07:42:49,API Gateway,Timeout,P3,Resolvido,82,480,0,Engenharia,Cliente,2025-07-26 09:04:49,2
+82,2025-07-27 09:14:31,E-commerce,Falha de Job,P4,Resolvido,48,720,0,Dados,Cliente,2025-07-27 10:02:31,1
+83,2025-07-27 13:42:12,Data Pipeline,Lentidão,P3,Resolvido,95,480,0,Operações,Grafana Alert,2025-07-27 15:17:12,2
+84,2025-07-27 19:02:55,CRM,Erro 5xx,P2,Resolvido,128,240,0,Engenharia,Prometheus,2025-07-27 21:10:55,3
+85,2025-07-27 21:46:54,ERP,Erro 5xx,P1,Em andamento,274,180,1,Engenharia,Zabbix,,5
+86,2025-07-28 04:01:57,API Gateway,Erro 5xx,P2,Resolvido,148,240,0,Operações,Cliente,2025-07-28 06:29:57,3
+87,2025-07-28 09:03:24,API Gateway,Lentidão,P3,Resolvido,83,480,0,Dados,Service Desk,2025-07-28 10:26:24,2
+88,2025-07-28 11:41:19,E-commerce,Indisponibilidade,P3,Em andamento,78,480,0,Operações,Service Desk,,2
+89,2025-07-28 13:53:30,Data Pipeline,Fila/Backlog,P3,Resolvido,95,480,0,Engenharia,Cliente,2025-07-28 15:28:30,2
+90,2025-07-28 14:00:12,Data Pipeline,Erro 5xx,P2,Resolvido,169,240,0,Engenharia,Zabbix,2025-07-28 16:49:12,3
+91,2025-07-28 18:40:35,Rede/VPN,Erro 5xx,P3,Aguardando fornecedor,80,480,0,Dados,Service Desk,,2
+92,2025-07-29 06:21:48,Rede/VPN,Erro 5xx,P4,Resolvido,56,720,0,Engenharia,Prometheus,2025-07-29 07:17:48,1
+93,2025-07-29 06:51:35,Rede/VPN,Incidente de Rede,P2,Resolvido,181,240,0,Operações,Zabbix,2025-07-29 09:52:35,3
+94,2025-07-29 11:25:08,CRM,Fila/Backlog,P3,Aguardando fornecedor,77,480,0,Engenharia,Grafana Alert,,2
+95,2025-07-29 11:30:58,Email,Erro de autenticação,P3,Em andamento,74,480,0,Engenharia,Grafana Alert,,2
+96,2025-07-29 17:03:40,Data Pipeline,Lentidão,P3,Resolvido,88,480,0,Engenharia,Synthetic Monitor,2025-07-29 18:31:40,2
+97,2025-07-30 07:07:52,API Gateway,Falha de Job,P2,Resolvido,142,240,0,Engenharia,Prometheus,2025-07-30 09:29:52,3
+98,2025-07-30 14:20:52,Data Pipeline,Incidente de Rede,P3,Resolvido,82,480,0,Operações,Cliente,2025-07-30 15:42:52,2
+99,2025-07-30 16:16:03,CRM,Indisponibilidade,P4,Em andamento,41,720,0,Engenharia,Service Desk,,1
+100,2025-07-30 17:20:12,Data Pipeline,Incidente de Rede,P3,Resolvido,85,480,0,Dados,Service Desk,2025-07-30 18:45:12,2
+101,2025-07-31 00:09:58,Rede/VPN,Timeout,P4,Resolvido,44,720,0,Operações,Synthetic Monitor,2025-07-31 00:53:58,1
+102,2025-07-31 03:24:10,BI/Analytics,Indisponibilidade,P4,Resolvido,41,720,0,Produto,Grafana Alert,2025-07-31 04:05:10,1
+103,2025-07-31 09:43:46,BI/Analytics,Falha de Job,P2,Aguardando fornecedor,140,240,0,Dados,Grafana Alert,,3
+104,2025-07-31 13:59:09,Data Pipeline,Indisponibilidade,P3,Em andamento,83,480,0,Engenharia,Zabbix,,2
+105,2025-07-31 15:32:54,Data Pipeline,Indisponibilidade,P3,Resolvido,86,480,0,Dados,Prometheus,2025-07-31 16:58:54,2
+106,2025-07-31 16:10:57,Email,Indisponibilidade,P4,Resolvido,48,720,0,Produto,Cliente,2025-07-31 16:58:57,1
+107,2025-08-01 05:11:12,CRM,Erro de autenticação,P1,Aguardando fornecedor,246,180,1,Dados,Grafana Alert,,5
+108,2025-08-01 21:05:14,Email,Fila/Backlog,P3,Aguardando fornecedor,69,480,0,Operações,Prometheus,,2
+109,2025-08-02 06:42:22,Data Pipeline,Erro de autenticação,P4,Resolvido,47,720,0,Engenharia,Prometheus,2025-08-02 07:29:22,1
+110,2025-08-02 10:08:30,ERP,Indisponibilidade,P2,Resolvido,145,240,0,Produto,Grafana Alert,2025-08-02 12:33:30,3
+111,2025-08-02 10:13:49,ERP,Lentidão,P3,Resolvido,83,480,0,Engenharia,Service Desk,2025-08-02 11:36:49,2
+112,2025-08-02 10:23:22,Email,Falha de Job,P2,Resolvido,122,240,0,Dados,Prometheus,2025-08-02 12:25:22,3
+113,2025-08-02 11:07:11,ERP,Incidente de Rede,P4,Resolvido,49,720,0,Engenharia,Service Desk,2025-08-02 11:56:11,1
+114,2025-08-02 12:46:07,CRM,Falha de Job,P4,Resolvido,36,720,0,Engenharia,Service Desk,2025-08-02 13:22:07,1
+115,2025-08-02 12:54:24,CRM,Indisponibilidade,P2,Resolvido,137,240,0,Produto,Cliente,2025-08-02 15:11:24,3
+116,2025-08-02 13:24:39,E-commerce,Falha de Job,P3,Em andamento,79,480,0,Engenharia,Prometheus,,2
+117,2025-08-02 18:32:51,CRM,Timeout,P2,Resolvido,131,240,0,Engenharia,Service Desk,2025-08-02 20:43:51,3
+118,2025-08-03 09:04:44,Rede/VPN,Fila/Backlog,P3,Resolvido,86,480,0,Operações,Zabbix,2025-08-03 10:30:44,2
+119,2025-08-03 09:13:16,ERP,Lentidão,P3,Resolvido,79,480,0,Engenharia,Grafana Alert,2025-08-03 10:32:16,2
+120,2025-08-03 12:42:38,Email,Incidente de Rede,P4,Resolvido,39,720,0,Dados,Service Desk,2025-08-03 13:21:38,1
+121,2025-08-03 21:53:33,BI/Analytics,Erro de autenticação,P1,Resolvido,259,180,1,Engenharia,Service Desk,2025-08-04 02:12:33,5
+122,2025-08-04 06:51:28,CRM,Indisponibilidade,P2,Resolvido,125,240,0,Engenharia,Prometheus,2025-08-04 08:56:28,3
+123,2025-08-04 09:13:28,E-commerce,Lentidão,P3,Resolvido,87,480,0,Produto,Cliente,2025-08-04 10:40:28,2
+124,2025-08-05 03:32:33,Data Pipeline,Erro de autenticação,P3,Resolvido,89,480,0,Engenharia,Zabbix,2025-08-05 05:01:33,2
+125,2025-08-05 03:46:27,ERP,Indisponibilidade,P3,Em andamento,84,480,0,Operações,Service Desk,,2
+126,2025-08-05 08:04:25,CRM,Erro 5xx,P1,Resolvido,250,180,1,Produto,Synthetic Monitor,2025-08-05 12:14:25,5
+127,2025-08-05 13:29:13,BI/Analytics,Erro de autenticação,P2,Em andamento,131,240,0,Produto,Service Desk,,3
+128,2025-08-05 15:19:09,BI/Analytics,Incidente de Rede,P4,Em andamento,48,720,0,Operações,Cliente,,1
+129,2025-08-05 19:05:02,Email,Indisponibilidade,P1,Em andamento,224,180,1,Operações,Service Desk,,5
+130,2025-08-06 03:49:59,CRM,Fila/Backlog,P2,Resolvido,132,240,0,Engenharia,Cliente,2025-08-06 06:01:59,3
+131,2025-08-06 13:34:53,Rede/VPN,Incidente de Rede,P4,Resolvido,45,720,0,Produto,Service Desk,2025-08-06 14:19:53,1
+132,2025-08-07 06:42:42,Rede/VPN,Falha de Job,P1,Resolvido,323,180,1,Produto,Service Desk,2025-08-07 12:05:42,5
+133,2025-08-07 08:33:12,API Gateway,Incidente de Rede,P3,Resolvido,75,480,0,Operações,Prometheus,2025-08-07 09:48:12,2
+134,2025-08-07 09:57:40,Rede/VPN,Lentidão,P2,Resolvido,158,240,0,Engenharia,Service Desk,2025-08-07 12:35:40,3
+135,2025-08-08 04:32:10,ERP,Falha de Job,P4,Aguardando fornecedor,44,720,0,Produto,Prometheus,,1
+136,2025-08-08 07:23:32,E-commerce,Incidente de Rede,P3,Resolvido,78,480,0,Produto,Synthetic Monitor,2025-08-08 08:41:32,2
+137,2025-08-08 07:59:43,Data Pipeline,Erro 5xx,P4,Em andamento,51,720,0,Engenharia,Prometheus,,1
+138,2025-08-08 09:40:50,E-commerce,Erro de autenticação,P2,Resolvido,166,240,0,Operações,Prometheus,2025-08-08 12:26:50,3
+139,2025-08-08 12:07:23,E-commerce,Fila/Backlog,P3,Resolvido,80,480,0,Dados,Cliente,2025-08-08 13:27:23,2
+140,2025-08-08 13:28:48,Email,Erro de autenticação,P3,Resolvido,66,480,0,Operações,Prometheus,2025-08-08 14:34:48,2
+141,2025-08-08 17:42:18,BI/Analytics,Erro 5xx,P2,Resolvido,129,240,0,Produto,Grafana Alert,2025-08-08 19:51:18,3
+142,2025-08-08 21:51:40,Data Pipeline,Incidente de Rede,P2,Resolvido,166,240,0,Operações,Service Desk,2025-08-09 00:37:40,3
+143,2025-08-09 07:11:39,Email,Incidente de Rede,P1,Resolvido,225,180,1,Engenharia,Zabbix,2025-08-09 10:56:39,5
+144,2025-08-09 13:51:41,BI/Analytics,Erro de autenticação,P4,Resolvido,38,720,0,Operações,Zabbix,2025-08-09 14:29:41,1
+145,2025-08-09 17:44:59,E-commerce,Falha de Job,P3,Resolvido,89,480,0,Dados,Grafana Alert,2025-08-09 19:13:59,2
+146,2025-08-10 10:22:58,API Gateway,Erro de autenticação,P3,Resolvido,77,480,0,Produto,Prometheus,2025-08-10 11:39:58,2
+147,2025-08-10 12:24:13,API Gateway,Falha de Job,P3,Aguardando fornecedor,78,480,0,Engenharia,Prometheus,,2
+148,2025-08-10 15:25:51,ERP,Fila/Backlog,P3,Resolvido,74,480,0,Operações,Zabbix,2025-08-10 16:39:51,2
+149,2025-08-10 19:57:54,Email,Erro de autenticação,P3,Resolvido,58,480,0,Operações,Grafana Alert,2025-08-10 20:55:54,2
+150,2025-08-10 23:58:16,API Gateway,Lentidão,P3,Resolvido,75,480,0,Produto,Prometheus,2025-08-11 01:13:16,2
+151,2025-08-11 00:16:15,API Gateway,Timeout,P3,Resolvido,85,480,0,Engenharia,Zabbix,2025-08-11 01:41:15,2
+152,2025-08-11 14:09:57,E-commerce,Erro 5xx,P2,Resolvido,147,240,0,Produto,Service Desk,2025-08-11 16:36:57,3
+153,2025-08-11 15:12:49,E-commerce,Lentidão,P4,Resolvido,43,720,0,Dados,Service Desk,2025-08-11 15:55:49,1
+154,2025-08-11 22:08:55,BI/Analytics,Lentidão,P3,Aguardando fornecedor,71,480,0,Engenharia,Zabbix,,2
+155,2025-08-12 02:24:54,ERP,Incidente de Rede,P2,Resolvido,156,240,0,Dados,Prometheus,2025-08-12 05:00:54,3
+156,2025-08-12 02:34:59,E-commerce,Indisponibilidade,P3,Resolvido,87,480,0,Operações,Cliente,2025-08-12 04:01:59,2
+157,2025-08-12 08:26:10,CRM,Falha de Job,P2,Resolvido,128,240,0,Engenharia,Service Desk,2025-08-12 10:34:10,3
+158,2025-08-12 10:28:30,Data Pipeline,Falha de Job,P4,Resolvido,58,720,0,Engenharia,Grafana Alert,2025-08-12 11:26:30,1
+159,2025-08-13 16:02:15,Data Pipeline,Indisponibilidade,P4,Resolvido,46,720,0,Engenharia,Grafana Alert,2025-08-13 16:48:15,1
+160,2025-08-13 22:58:35,Data Pipeline,Fila/Backlog,P4,Resolvido,56,720,0,Dados,Prometheus,2025-08-13 23:54:35,1
+161,2025-08-14 14:44:01,ERP,Fila/Backlog,P2,Resolvido,137,240,0,Engenharia,Cliente,2025-08-14 17:01:01,3
+162,2025-08-15 03:44:53,E-commerce,Erro 5xx,P2,Resolvido,161,240,0,Dados,Synthetic Monitor,2025-08-15 06:25:53,3
+163,2025-08-15 04:46:04,Email,Timeout,P2,Resolvido,116,240,0,Engenharia,Synthetic Monitor,2025-08-15 06:42:04,3
+164,2025-08-15 13:44:53,Rede/VPN,Erro de autenticação,P1,Resolvido,306,180,1,Operações,Prometheus,2025-08-15 18:50:53,5
+165,2025-08-16 08:21:02,Rede/VPN,Erro de autenticação,P2,Resolvido,159,240,0,Engenharia,Prometheus,2025-08-16 11:00:02,3
+166,2025-08-16 09:05:19,Rede/VPN,Erro de autenticação,P1,Resolvido,311,180,1,Produto,Zabbix,2025-08-16 14:16:19,5
+167,2025-08-16 17:46:56,Email,Falha de Job,P4,Resolvido,35,720,0,Dados,Prometheus,2025-08-16 18:21:56,1
+168,2025-08-16 22:43:15,ERP,Timeout,P1,Resolvido,277,180,1,Engenharia,Prometheus,2025-08-17 03:20:15,5
+169,2025-08-16 22:45:33,CRM,Erro de autenticação,P2,Resolvido,127,240,0,Operações,Service Desk,2025-08-17 00:52:33,3
+170,2025-08-16 22:59:19,Data Pipeline,Incidente de Rede,P4,Cancelado,53,720,0,Operações,Prometheus,,1
+171,2025-08-17 00:50:48,CRM,Falha de Job,P3,Resolvido,72,480,0,Operações,Synthetic Monitor,2025-08-17 02:02:48,2
+172,2025-08-18 07:37:05,Email,Incidente de Rede,P3,Resolvido,64,480,0,Produto,Zabbix,2025-08-18 08:41:05,2
+173,2025-08-19 18:48:26,API Gateway,Timeout,P3,Resolvido,77,480,0,Operações,Zabbix,2025-08-19 20:05:26,2
+174,2025-08-21 19:59:28,Email,Erro de autenticação,P4,Em andamento,38,720,0,Engenharia,Cliente,,1
+175,2025-08-22 15:25:52,BI/Analytics,Falha de Job,P3,Resolvido,76,480,0,Engenharia,Service Desk,2025-08-22 16:41:52,2
+176,2025-08-22 17:15:54,Data Pipeline,Erro 5xx,P3,Resolvido,106,480,0,Engenharia,Prometheus,2025-08-22 19:01:54,2
+177,2025-08-22 21:53:34,BI/Analytics,Erro 5xx,P3,Resolvido,79,480,0,Operações,Service Desk,2025-08-22 23:12:34,2
+178,2025-08-23 06:43:29,Data Pipeline,Erro de autenticação,P3,Em andamento,94,480,0,Engenharia,Prometheus,,2
+179,2025-08-23 09:49:53,BI/Analytics,Incidente de Rede,P2,Resolvido,173,240,0,Operações,Zabbix,2025-08-23 12:42:53,3
+180,2025-08-23 22:56:57,CRM,Fila/Backlog,P3,Aguardando fornecedor,73,480,0,Dados,Grafana Alert,,2
+181,2025-08-23 23:20:37,Data Pipeline,Erro de autenticação,P2,Resolvido,169,240,0,Operações,Prometheus,2025-08-24 02:09:37,3
+182,2025-08-24 06:34:30,Data Pipeline,Erro de autenticação,P3,Em andamento,92,480,0,Operações,Service Desk,,2
+183,2025-08-24 14:57:51,ERP,Erro 5xx,P2,Resolvido,138,240,0,Operações,Prometheus,2025-08-24 17:15:51,3
+184,2025-08-24 16:25:31,API Gateway,Timeout,P2,Resolvido,146,240,0,Engenharia,Service Desk,2025-08-24 18:51:31,3
+185,2025-08-24 20:35:01,BI/Analytics,Erro 5xx,P2,Resolvido,134,240,0,Operações,Service Desk,2025-08-24 22:49:01,3
+186,2025-08-24 21:44:09,Rede/VPN,Fila/Backlog,P4,Resolvido,51,720,0,Engenharia,Zabbix,2025-08-24 22:35:09,1
+187,2025-08-24 22:11:43,E-commerce,Erro 5xx,P2,Resolvido,153,240,0,Engenharia,Zabbix,2025-08-25 00:44:43,3
+188,2025-08-25 09:27:02,CRM,Erro 5xx,P3,Resolvido,71,480,0,Engenharia,Grafana Alert,2025-08-25 10:38:02,2
+189,2025-08-25 13:51:27,E-commerce,Incidente de Rede,P4,Resolvido,53,720,0,Operações,Service Desk,2025-08-25 14:44:27,1
+190,2025-08-25 15:38:26,ERP,Erro 5xx,P1,Resolvido,279,180,1,Operações,Service Desk,2025-08-25 20:17:26,5
+191,2025-08-25 21:43:26,BI/Analytics,Indisponibilidade,P3,Resolvido,72,480,0,Produto,Service Desk,2025-08-25 22:55:26,2
+192,2025-08-26 13:53:10,API Gateway,Erro de autenticação,P2,Em andamento,145,240,0,Operações,Grafana Alert,,3
+193,2025-08-26 22:50:20,CRM,Fila/Backlog,P2,Resolvido,138,240,0,Engenharia,Prometheus,2025-08-27 01:08:20,3
+194,2025-08-27 11:58:14,Data Pipeline,Indisponibilidade,P3,Resolvido,93,480,0,Produto,Service Desk,2025-08-27 13:31:14,2
+195,2025-08-27 20:35:24,ERP,Erro 5xx,P4,Resolvido,37,720,0,Produto,Prometheus,2025-08-27 21:12:24,1
+196,2025-08-27 22:52:45,CRM,Lentidão,P2,Em andamento,129,240,0,Operações,Service Desk,,3
+197,2025-08-28 02:51:26,Rede/VPN,Fila/Backlog,P3,Resolvido,86,480,0,Engenharia,Prometheus,2025-08-28 04:17:26,2
+198,2025-08-28 18:50:18,Rede/VPN,Timeout,P2,Resolvido,165,240,0,Operações,Prometheus,2025-08-28 21:35:18,3
+199,2025-08-29 09:12:49,BI/Analytics,Incidente de Rede,P3,Aguardando fornecedor,79,480,0,Engenharia,Service Desk,,2
+200,2025-08-30 14:01:39,Data Pipeline,Erro de autenticação,P3,Aguardando fornecedor,90,480,0,Operações,Grafana Alert,,2
+201,2025-08-30 21:22:48,API Gateway,Falha de Job,P3,Resolvido,82,480,0,Dados,Service Desk,2025-08-30 22:44:48,2
+202,2025-08-31 03:18:23,Email,Lentidão,P3,Resolvido,64,480,0,Engenharia,Grafana Alert,2025-08-31 04:22:23,2
+203,2025-08-31 16:21:50,BI/Analytics,Falha de Job,P2,Resolvido,133,240,0,Operações,Synthetic Monitor,2025-08-31 18:34:50,3
+204,2025-08-31 19:40:03,Rede/VPN,Fila/Backlog,P3,Resolvido,84,480,0,Operações,Cliente,2025-08-31 21:04:03,2
+205,2025-08-31 22:31:13,BI/Analytics,Falha de Job,P3,Resolvido,73,480,0,Operações,Cliente,2025-08-31 23:44:13,2
+206,2025-09-01 08:04:37,Email,Falha de Job,P3,Resolvido,64,480,0,Operações,Service Desk,2025-09-01 09:08:37,2
+207,2025-09-01 18:20:18,BI/Analytics,Fila/Backlog,P1,Resolvido,256,180,1,Operações,Service Desk,2025-09-01 22:36:18,5
+208,2025-09-01 20:44:42,ERP,Erro 5xx,P3,Resolvido,74,480,0,Dados,Service Desk,2025-09-01 21:58:42,2
+209,2025-09-02 03:50:27,Rede/VPN,Fila/Backlog,P3,Resolvido,85,480,0,Engenharia,Grafana Alert,2025-09-02 05:15:27,2
+210,2025-09-02 14:03:27,API Gateway,Falha de Job,P1,Resolvido,285,180,1,Operações,Prometheus,2025-09-02 18:48:27,5
+211,2025-09-02 23:55:02,Data Pipeline,Incidente de Rede,P2,Em andamento,165,240,0,Engenharia,Service Desk,,3
+212,2025-09-03 03:49:15,Rede/VPN,Incidente de Rede,P3,Em andamento,88,480,0,Operações,Zabbix,,2
+213,2025-09-03 04:59:52,BI/Analytics,Lentidão,P3,Resolvido,69,480,0,Dados,Zabbix,2025-09-03 06:08:52,2
+214,2025-09-03 07:00:47,BI/Analytics,Fila/Backlog,P2,Resolvido,130,240,0,Operações,Cliente,2025-09-03 09:10:47,3
+215,2025-09-03 19:07:42,CRM,Indisponibilidade,P4,Resolvido,38,720,0,Engenharia,Zabbix,2025-09-03 19:45:42,1
+216,2025-09-04 01:52:19,Rede/VPN,Timeout,P3,Resolvido,90,480,0,Engenharia,Service Desk,2025-09-04 03:22:19,2
+217,2025-09-04 05:54:34,Rede/VPN,Incidente de Rede,P3,Resolvido,98,480,0,Operações,Service Desk,2025-09-04 07:32:34,2
+218,2025-09-04 06:44:43,CRM,Indisponibilidade,P3,Em andamento,75,480,0,Operações,Prometheus,,2
+219,2025-09-04 11:43:29,E-commerce,Timeout,P3,Em andamento,77,480,0,Produto,Cliente,,2
+220,2025-09-05 00:25:27,ERP,Incidente de Rede,P3,Em andamento,75,480,0,Dados,Prometheus,,2
+221,2025-09-05 01:19:17,Email,Falha de Job,P4,Em andamento,38,720,0,Engenharia,Cliente,,1
+222,2025-09-05 10:55:57,API Gateway,Erro de autenticação,P3,Aguardando fornecedor,80,480,0,Engenharia,Service Desk,,2
+223,2025-09-05 19:12:14,BI/Analytics,Indisponibilidade,P3,Resolvido,76,480,0,Engenharia,Prometheus,2025-09-05 20:28:14,2
+224,2025-09-05 20:27:01,API Gateway,Incidente de Rede,P3,Aguardando fornecedor,75,480,0,Engenharia,Zabbix,,2
+225,2025-09-05 21:24:39,BI/Analytics,Incidente de Rede,P3,Resolvido,73,480,0,Produto,Prometheus,2025-09-05 22:37:39,2
+226,2025-09-06 05:55:01,API Gateway,Fila/Backlog,P1,Resolvido,288,180,1,Engenharia,Grafana Alert,2025-09-06 10:43:01,5
+227,2025-09-06 11:49:49,Email,Incidente de Rede,P3,Resolvido,69,480,0,Engenharia,Prometheus,2025-09-06 12:58:49,2
+228,2025-09-07 02:43:48,ERP,Indisponibilidade,P3,Resolvido,73,480,0,Operações,Synthetic Monitor,2025-09-07 03:56:48,2
+229,2025-09-07 09:11:05,Data Pipeline,Fila/Backlog,P4,Resolvido,47,720,0,Dados,Prometheus,2025-09-07 09:58:05,1
+230,2025-09-07 12:33:32,Email,Indisponibilidade,P3,Resolvido,57,480,0,Operações,Cliente,2025-09-07 13:30:32,2
+231,2025-09-07 19:06:28,BI/Analytics,Incidente de Rede,P3,Resolvido,70,480,0,Operações,Zabbix,2025-09-07 20:16:28,2
+232,2025-09-07 21:00:29,Email,Timeout,P4,Resolvido,35,720,0,Engenharia,Synthetic Monitor,2025-09-07 21:35:29,1
+233,2025-09-08 07:42:25,ERP,Incidente de Rede,P3,Em andamento,72,480,0,Operações,Prometheus,,2
+234,2025-09-08 14:21:35,CRM,Fila/Backlog,P2,Resolvido,131,240,0,Operações,Grafana Alert,2025-09-08 16:32:35,3
+235,2025-09-08 19:40:56,ERP,Indisponibilidade,P2,Resolvido,142,240,0,Operações,Service Desk,2025-09-08 22:02:56,3
+236,2025-09-08 22:49:09,ERP,Indisponibilidade,P1,Resolvido,267,180,1,Engenharia,Zabbix,2025-09-09 03:16:09,5
+237,2025-09-09 02:32:04,Rede/VPN,Erro 5xx,P1,Resolvido,311,180,1,Engenharia,Cliente,2025-09-09 07:43:04,5
+238,2025-09-09 12:23:38,Rede/VPN,Timeout,P3,Resolvido,81,480,0,Operações,Prometheus,2025-09-09 13:44:38,2
+239,2025-09-09 23:33:59,Email,Lentidão,P3,Em andamento,67,480,0,Operações,Service Desk,,2
+240,2025-09-10 14:39:32,BI/Analytics,Falha de Job,P3,Resolvido,68,480,0,Produto,Service Desk,2025-09-10 15:47:32,2
+241,2025-09-10 21:49:54,Rede/VPN,Lentidão,P1,Resolvido,310,180,1,Dados,Service Desk,2025-09-11 02:59:54,5
+242,2025-09-10 23:52:55,Email,Erro de autenticação,P3,Resolvido,63,480,0,Operações,Zabbix,2025-09-11 00:55:55,2
+243,2025-09-10 23:56:36,ERP,Lentidão,P2,Resolvido,144,240,0,Dados,Zabbix,2025-09-11 02:20:36,3
+244,2025-09-11 11:15:26,E-commerce,Erro de autenticação,P4,Em andamento,47,720,0,Dados,Zabbix,,1
+245,2025-09-11 14:52:44,Data Pipeline,Erro de autenticação,P2,Resolvido,165,240,0,Operações,Prometheus,2025-09-11 17:37:44,3
+246,2025-09-11 18:53:26,BI/Analytics,Indisponibilidade,P3,Em andamento,68,480,0,Engenharia,Zabbix,,2
+247,2025-09-11 22:48:06,ERP,Fila/Backlog,P2,Resolvido,137,240,0,Engenharia,Synthetic Monitor,2025-09-12 01:05:06,3
+248,2025-09-12 04:05:23,Data Pipeline,Falha de Job,P3,Em andamento,85,480,0,Engenharia,Service Desk,,2
+249,2025-09-12 05:46:26,Rede/VPN,Incidente de Rede,P3,Resolvido,85,480,0,Produto,Service Desk,2025-09-12 07:11:26,2
+250,2025-09-12 07:05:34,ERP,Erro 5xx,P3,Em andamento,73,480,0,Engenharia,Prometheus,,2
+251,2025-09-12 13:49:45,API Gateway,Incidente de Rede,P2,Cancelado,152,240,0,Engenharia,Prometheus,,3
+252,2025-09-12 18:34:27,BI/Analytics,Incidente de Rede,P4,Resolvido,40,720,0,Engenharia,Service Desk,2025-09-12 19:14:27,1
+253,2025-09-12 22:39:16,Rede/VPN,Incidente de Rede,P3,Em andamento,81,480,0,Dados,Prometheus,,2
+254,2025-09-13 08:04:59,E-commerce,Erro 5xx,P3,Resolvido,81,480,0,Produto,Prometheus,2025-09-13 09:25:59,2
+255,2025-09-13 09:32:35,BI/Analytics,Falha de Job,P4,Resolvido,43,720,0,Engenharia,Grafana Alert,2025-09-13 10:15:35,1
+256,2025-09-13 09:38:13,CRM,Fila/Backlog,P4,Aguardando fornecedor,42,720,0,Dados,Service Desk,,1
+257,2025-09-13 12:31:45,BI/Analytics,Indisponibilidade,P2,Resolvido,152,240,0,Operações,Synthetic Monitor,2025-09-13 15:03:45,3
+258,2025-09-13 22:55:42,CRM,Erro 5xx,P2,Resolvido,127,240,0,Operações,Prometheus,2025-09-14 01:02:42,3
+259,2025-09-14 14:11:44,Data Pipeline,Timeout,P2,Resolvido,166,240,0,Produto,Grafana Alert,2025-09-14 16:57:44,3
+260,2025-09-14 23:29:43,API Gateway,Lentidão,P2,Resolvido,150,240,0,Dados,Zabbix,2025-09-15 01:59:43,3
+261,2025-09-15 04:18:54,CRM,Erro de autenticação,P3,Em andamento,70,480,0,Operações,Prometheus,,2
+262,2025-09-15 12:40:02,BI/Analytics,Falha de Job,P4,Resolvido,39,720,0,Engenharia,Service Desk,2025-09-15 13:19:02,1
+263,2025-09-15 14:31:59,E-commerce,Lentidão,P4,Resolvido,41,720,0,Operações,Zabbix,2025-09-15 15:12:59,1
+264,2025-09-15 22:10:34,ERP,Erro de autenticação,P3,Resolvido,74,480,0,Produto,Service Desk,2025-09-15 23:24:34,2
+265,2025-09-16 09:41:42,CRM,Lentidão,P3,Resolvido,66,480,0,Engenharia,Grafana Alert,2025-09-16 10:47:42,2
+266,2025-09-16 13:04:18,Rede/VPN,Fila/Backlog,P4,Em andamento,42,720,0,Operações,Zabbix,,1
+267,2025-09-16 13:20:05,Email,Lentidão,P4,Em andamento,34,720,0,Dados,Synthetic Monitor,,1
+268,2025-09-16 20:31:47,BI/Analytics,Incidente de Rede,P2,Resolvido,132,240,0,Operações,Grafana Alert,2025-09-16 22:43:47,3
+269,2025-09-17 11:18:11,CRM,Indisponibilidade,P3,Resolvido,73,480,0,Dados,Cliente,2025-09-17 12:31:11,2
+270,2025-09-17 15:14:20,API Gateway,Incidente de Rede,P4,Resolvido,48,720,0,Operações,Grafana Alert,2025-09-17 16:02:20,1
+271,2025-09-18 11:32:43,E-commerce,Falha de Job,P2,Resolvido,150,240,0,Dados,Synthetic Monitor,2025-09-18 14:02:43,3
+272,2025-09-19 11:22:15,Data Pipeline,Falha de Job,P3,Resolvido,87,480,0,Engenharia,Prometheus,2025-09-19 12:49:15,2
+273,2025-09-19 14:52:32,BI/Analytics,Falha de Job,P4,Resolvido,35,720,0,Operações,Grafana Alert,2025-09-19 15:27:32,1
+274,2025-09-21 06:00:02,Rede/VPN,Lentidão,P4,Resolvido,45,720,0,Operações,Service Desk,2025-09-21 06:45:02,1
+275,2025-09-22 00:34:13,Data Pipeline,Incidente de Rede,P4,Resolvido,51,720,0,Operações,Prometheus,2025-09-22 01:25:13,1
+276,2025-09-22 16:50:22,API Gateway,Fila/Backlog,P3,Resolvido,84,480,0,Engenharia,Grafana Alert,2025-09-22 18:14:22,2
+277,2025-09-22 22:34:21,BI/Analytics,Incidente de Rede,P2,Resolvido,133,240,0,Engenharia,Synthetic Monitor,2025-09-23 00:47:21,3
+278,2025-09-23 08:57:37,Data Pipeline,Incidente de Rede,P2,Em andamento,173,240,0,Produto,Service Desk,,3
+279,2025-09-23 10:13:43,E-commerce,Fila/Backlog,P3,Resolvido,77,480,0,Produto,Service Desk,2025-09-23 11:30:43,2
+280,2025-09-23 11:49:16,CRM,Erro 5xx,P3,Resolvido,65,480,0,Engenharia,Service Desk,2025-09-23 12:54:16,2
+281,2025-09-23 23:21:19,ERP,Indisponibilidade,P3,Em andamento,80,480,0,Engenharia,Cliente,,2
+282,2025-09-24 00:04:23,E-commerce,Indisponibilidade,P3,Em andamento,95,480,0,Engenharia,Cliente,,2
+283,2025-09-24 01:27:58,ERP,Erro de autenticação,P3,Resolvido,79,480,0,Produto,Service Desk,2025-09-24 02:46:58,2
+284,2025-09-24 04:37:10,API Gateway,Falha de Job,P3,Resolvido,79,480,0,Engenharia,Prometheus,2025-09-24 05:56:10,2
+285,2025-09-24 06:18:20,Rede/VPN,Fila/Backlog,P2,Resolvido,153,240,0,Dados,Zabbix,2025-09-24 08:51:20,3
+286,2025-09-24 22:43:10,CRM,Erro de autenticação,P2,Resolvido,124,240,0,Produto,Service Desk,2025-09-25 00:47:10,3
+287,2025-09-25 00:36:12,API Gateway,Lentidão,P2,Resolvido,149,240,0,Operações,Cliente,2025-09-25 03:05:12,3
+288,2025-09-25 01:17:42,BI/Analytics,Fila/Backlog,P2,Resolvido,134,240,0,Operações,Grafana Alert,2025-09-25 03:31:42,3
+289,2025-09-25 16:17:00,Email,Timeout,P4,Resolvido,33,720,0,Engenharia,Zabbix,2025-09-25 16:50:00,1
+290,2025-09-25 16:31:34,Data Pipeline,Incidente de Rede,P3,Resolvido,88,480,0,Operações,Prometheus,2025-09-25 17:59:34,2
+291,2025-09-25 19:27:24,CRM,Timeout,P2,Aguardando fornecedor,131,240,0,Dados,Service Desk,,3
+292,2025-09-26 07:34:10,BI/Analytics,Fila/Backlog,P3,Resolvido,79,480,0,Engenharia,Cliente,2025-09-26 08:53:10,2
+293,2025-09-27 00:51:21,E-commerce,Incidente de Rede,P3,Em andamento,83,480,0,Engenharia,Zabbix,,2
+294,2025-09-27 03:47:32,CRM,Erro de autenticação,P1,Cancelado,258,180,1,Engenharia,Service Desk,,5
+295,2025-09-27 09:31:34,BI/Analytics,Incidente de Rede,P2,Em andamento,136,240,0,Operações,Service Desk,,3
+296,2025-09-27 22:19:29,Data Pipeline,Erro 5xx,P2,Resolvido,165,240,0,Engenharia,Synthetic Monitor,2025-09-28 01:04:29,3
+297,2025-09-28 08:10:41,Rede/VPN,Lentidão,P3,Em andamento,92,480,0,Operações,Zabbix,,2
+298,2025-09-28 21:28:46,Data Pipeline,Erro de autenticação,P2,Resolvido,162,240,0,Engenharia,Synthetic Monitor,2025-09-29 00:10:46,3
+299,2025-09-30 07:44:03,Rede/VPN,Lentidão,P1,Resolvido,341,180,1,Dados,Service Desk,2025-09-30 13:25:03,5
+300,2025-10-01 05:42:55,CRM,Indisponibilidade,P1,Em andamento,252,180,1,Engenharia,Service Desk,,5
+301,2025-10-02 08:38:35,E-commerce,Incidente de Rede,P3,Resolvido,84,480,0,Dados,Zabbix,2025-10-02 10:02:35,2
+302,2025-10-02 17:59:17,CRM,Falha de Job,P1,Resolvido,253,180,1,Produto,Service Desk,2025-10-02 22:12:17,5
+303,2025-10-03 06:45:43,E-commerce,Lentidão,P4,Resolvido,62,720,0,Engenharia,Service Desk,2025-10-03 07:47:43,1
+304,2025-10-03 08:36:03,BI/Analytics,Falha de Job,P2,Em andamento,141,240,0,Engenharia,Prometheus,,3
+305,2025-10-03 18:41:14,CRM,Indisponibilidade,P3,Resolvido,64,480,0,Engenharia,Grafana Alert,2025-10-03 19:45:14,2
+306,2025-10-03 22:21:00,Data Pipeline,Erro 5xx,P3,Resolvido,98,480,0,Operações,Service Desk,2025-10-03 23:59:00,2
+307,2025-10-04 04:06:16,Email,Timeout,P3,Em andamento,62,480,0,Operações,Service Desk,,2
+308,2025-10-04 07:36:53,Email,Erro 5xx,P1,Resolvido,227,180,1,Engenharia,Zabbix,2025-10-04 11:23:53,5
+309,2025-10-04 17:11:54,API Gateway,Timeout,P3,Resolvido,74,480,0,Operações,Grafana Alert,2025-10-04 18:25:54,2
+310,2025-10-05 11:12:56,API Gateway,Falha de Job,P4,Resolvido,48,720,0,Engenharia,Prometheus,2025-10-05 12:00:56,1
+311,2025-10-05 13:44:57,BI/Analytics,Indisponibilidade,P1,Aguardando fornecedor,259,180,1,Engenharia,Synthetic Monitor,,5
+312,2025-10-05 17:14:24,Rede/VPN,Indisponibilidade,P2,Resolvido,161,240,0,Dados,Synthetic Monitor,2025-10-05 19:55:24,3
+313,2025-10-05 18:03:18,Email,Incidente de Rede,P4,Resolvido,36,720,0,Operações,Prometheus,2025-10-05 18:39:18,1
+314,2025-10-05 23:11:39,BI/Analytics,Fila/Backlog,P3,Resolvido,89,480,0,Dados,Zabbix,2025-10-06 00:40:39,2
+315,2025-10-06 00:17:11,Email,Fila/Backlog,P2,Em andamento,135,240,0,Operações,Prometheus,,3
+316,2025-10-06 02:48:39,E-commerce,Erro de autenticação,P2,Resolvido,154,240,0,Produto,Grafana Alert,2025-10-06 05:22:39,3
+317,2025-10-06 05:37:42,Data Pipeline,Erro de autenticação,P3,Resolvido,88,480,0,Engenharia,Cliente,2025-10-06 07:05:42,2
+318,2025-10-07 07:44:20,ERP,Timeout,P3,Cancelado,74,480,0,Operações,Service Desk,,2
+319,2025-10-07 19:18:41,Rede/VPN,Fila/Backlog,P3,Resolvido,92,480,0,Operações,Zabbix,2025-10-07 20:50:41,2
+320,2025-10-08 14:07:04,BI/Analytics,Lentidão,P4,Resolvido,40,720,0,Operações,Zabbix,2025-10-08 14:47:04,1
+321,2025-10-09 01:29:14,Data Pipeline,Timeout,P3,Resolvido,86,480,0,Engenharia,Prometheus,2025-10-09 02:55:14,2
+322,2025-10-09 05:49:15,API Gateway,Timeout,P2,Em andamento,154,240,0,Engenharia,Cliente,,3
+323,2025-10-09 05:53:38,ERP,Indisponibilidade,P3,Resolvido,74,480,0,Operações,Service Desk,2025-10-09 07:07:38,2
+324,2025-10-09 11:01:43,BI/Analytics,Erro de autenticação,P2,Resolvido,136,240,0,Operações,Service Desk,2025-10-09 13:17:43,3
+325,2025-10-09 14:23:19,ERP,Falha de Job,P2,Resolvido,137,240,0,Engenharia,Prometheus,2025-10-09 16:40:19,3
+326,2025-10-09 14:50:06,ERP,Fila/Backlog,P1,Resolvido,278,180,1,Operações,Synthetic Monitor,2025-10-09 19:28:06,5
+327,2025-10-09 15:35:53,E-commerce,Lentidão,P2,Em andamento,170,240,0,Engenharia,Prometheus,,3
+328,2025-10-09 15:56:13,ERP,Indisponibilidade,P3,Resolvido,80,480,0,Dados,Cliente,2025-10-09 17:16:13,2
+329,2025-10-09 18:16:33,API Gateway,Fila/Backlog,P1,Resolvido,297,180,1,Engenharia,Cliente,2025-10-09 23:13:33,5
+330,2025-10-09 22:37:13,Data Pipeline,Erro de autenticação,P3,Em andamento,85,480,0,Dados,Grafana Alert,,2
+331,2025-10-09 23:17:11,CRM,Incidente de Rede,P3,Resolvido,71,480,0,Engenharia,Cliente,2025-10-10 00:28:11,2
+332,2025-10-10 07:38:32,ERP,Fila/Backlog,P3,Resolvido,72,480,0,Engenharia,Prometheus,2025-10-10 08:50:32,2
+333,2025-10-10 10:03:42,ERP,Incidente de Rede,P3,Resolvido,75,480,0,Operações,Service Desk,2025-10-10 11:18:42,2
+334,2025-10-10 14:14:58,API Gateway,Lentidão,P3,Resolvido,84,480,0,Operações,Zabbix,2025-10-10 15:38:58,2
+335,2025-10-10 19:40:30,ERP,Erro de autenticação,P3,Resolvido,77,480,0,Engenharia,Grafana Alert,2025-10-10 20:57:30,2
+336,2025-10-10 19:51:32,Rede/VPN,Lentidão,P1,Resolvido,305,180,1,Operações,Prometheus,2025-10-11 00:56:32,5
+337,2025-10-10 23:46:06,E-commerce,Fila/Backlog,P3,Resolvido,77,480,0,Dados,Zabbix,2025-10-11 01:03:06,2
+338,2025-10-11 08:25:25,CRM,Lentidão,P3,Resolvido,65,480,0,Engenharia,Zabbix,2025-10-11 09:30:25,2
+339,2025-10-11 14:48:18,API Gateway,Erro de autenticação,P2,Resolvido,151,240,0,Dados,Prometheus,2025-10-11 17:19:18,3
+340,2025-10-11 20:55:48,API Gateway,Erro 5xx,P1,Resolvido,304,180,1,Operações,Service Desk,2025-10-12 01:59:48,5
+341,2025-10-12 06:47:50,ERP,Lentidão,P2,Resolvido,152,240,0,Produto,Grafana Alert,2025-10-12 09:19:50,3
+342,2025-10-12 09:35:16,ERP,Indisponibilidade,P3,Em andamento,70,480,0,Engenharia,Prometheus,,2
+343,2025-10-12 12:11:53,BI/Analytics,Fila/Backlog,P3,Resolvido,83,480,0,Operações,Synthetic Monitor,2025-10-12 13:34:53,2
+344,2025-10-12 17:01:41,ERP,Incidente de Rede,P2,Resolvido,148,240,0,Engenharia,Synthetic Monitor,2025-10-12 19:29:41,3
+345,2025-10-12 17:06:30,Data Pipeline,Lentidão,P4,Resolvido,44,720,0,Engenharia,Zabbix,2025-10-12 17:50:30,1
+346,2025-10-13 06:02:41,API Gateway,Erro de autenticação,P4,Em andamento,43,720,0,Dados,Grafana Alert,,1
+347,2025-10-13 11:44:56,CRM,Lentidão,P2,Resolvido,137,240,0,Engenharia,Service Desk,2025-10-13 14:01:56,3
+348,2025-10-13 12:09:31,API Gateway,Falha de Job,P4,Resolvido,48,720,0,Operações,Service Desk,2025-10-13 12:57:31,1
+349,2025-10-14 07:17:52,Email,Erro de autenticação,P1,Resolvido,221,180,1,Produto,Grafana Alert,2025-10-14 10:58:52,5
+350,2025-10-14 09:38:32,Email,Incidente de Rede,P4,Resolvido,41,720,0,Engenharia,Service Desk,2025-10-14 10:19:32,1
+351,2025-10-14 17:06:12,CRM,Lentidão,P4,Resolvido,33,720,0,Operações,Zabbix,2025-10-14 17:39:12,1
+352,2025-10-14 17:45:44,CRM,Indisponibilidade,P1,Resolvido,249,180,1,Produto,Prometheus,2025-10-14 21:54:44,5
+353,2025-10-15 02:54:02,E-commerce,Fila/Backlog,P3,Em andamento,90,480,0,Operações,Service Desk,,2
+354,2025-10-15 09:11:44,API Gateway,Timeout,P4,Resolvido,45,720,0,Operações,Service Desk,2025-10-15 09:56:44,1
+355,2025-10-15 11:14:34,Rede/VPN,Incidente de Rede,P4,Em andamento,45,720,0,Engenharia,Cliente,,1
+356,2025-10-15 17:28:08,E-commerce,Falha de Job,P4,Em andamento,52,720,0,Operações,Zabbix,,1
+357,2025-10-15 20:02:51,CRM,Incidente de Rede,P3,Em andamento,76,480,0,Engenharia,Zabbix,,2
+358,2025-10-16 03:43:56,BI/Analytics,Timeout,P1,Resolvido,271,180,1,Operações,Zabbix,2025-10-16 08:14:56,5
+359,2025-10-16 08:52:00,ERP,Erro 5xx,P4,Resolvido,48,720,0,Engenharia,Prometheus,2025-10-16 09:40:00,1
+360,2025-10-16 09:39:11,API Gateway,Erro de autenticação,P3,Resolvido,86,480,0,Operações,Zabbix,2025-10-16 11:05:11,2
+361,2025-10-16 10:01:38,Rede/VPN,Lentidão,P3,Resolvido,89,480,0,Dados,Service Desk,2025-10-16 11:30:38,2
+362,2025-10-16 11:07:49,E-commerce,Erro de autenticação,P3,Em andamento,83,480,0,Operações,Service Desk,,2
+363,2025-10-17 02:36:19,ERP,Erro 5xx,P3,Resolvido,76,480,0,Engenharia,Service Desk,2025-10-17 03:52:19,2
+364,2025-10-17 06:42:09,E-commerce,Indisponibilidade,P2,Resolvido,153,240,0,Operações,Grafana Alert,2025-10-17 09:15:09,3
+365,2025-10-17 08:51:17,BI/Analytics,Lentidão,P3,Resolvido,68,480,0,Operações,Zabbix,2025-10-17 09:59:17,2
+366,2025-10-17 10:22:50,ERP,Fila/Backlog,P1,Aguardando fornecedor,270,180,1,Produto,Service Desk,,5
+367,2025-10-17 22:25:41,E-commerce,Erro 5xx,P3,Resolvido,81,480,0,Engenharia,Zabbix,2025-10-17 23:46:41,2
+368,2025-10-17 22:29:12,ERP,Incidente de Rede,P4,Resolvido,44,720,0,Dados,Cliente,2025-10-17 23:13:12,1
+369,2025-10-18 07:03:49,ERP,Erro de autenticação,P3,Em andamento,87,480,0,Operações,Zabbix,,2
+370,2025-10-18 09:41:09,Data Pipeline,Incidente de Rede,P3,Cancelado,88,480,0,Operações,Service Desk,,2
+371,2025-10-18 20:23:20,E-commerce,Timeout,P2,Resolvido,161,240,0,Engenharia,Cliente,2025-10-18 23:04:20,3
+372,2025-10-19 07:08:39,Data Pipeline,Indisponibilidade,P4,Em andamento,56,720,0,Engenharia,Service Desk,,1
+373,2025-10-19 08:43:30,Data Pipeline,Lentidão,P3,Em andamento,87,480,0,Operações,Service Desk,,2
+374,2025-10-19 09:58:14,Email,Timeout,P2,Resolvido,121,240,0,Engenharia,Service Desk,2025-10-19 11:59:14,3
+375,2025-10-19 20:49:14,ERP,Fila/Backlog,P2,Resolvido,141,240,0,Engenharia,Zabbix,2025-10-19 23:10:14,3
+376,2025-10-19 22:27:44,BI/Analytics,Erro 5xx,P2,Resolvido,145,240,0,Engenharia,Service Desk,2025-10-20 00:52:44,3
+377,2025-10-20 05:07:47,Data Pipeline,Fila/Backlog,P3,Resolvido,92,480,0,Produto,Cliente,2025-10-20 06:39:47,2
+378,2025-10-20 13:42:33,E-commerce,Incidente de Rede,P4,Resolvido,42,720,0,Produto,Synthetic Monitor,2025-10-20 14:24:33,1
+379,2025-10-20 21:27:55,Email,Erro de autenticação,P3,Resolvido,65,480,0,Operações,Grafana Alert,2025-10-20 22:32:55,2
+380,2025-10-21 21:42:48,BI/Analytics,Indisponibilidade,P2,Resolvido,149,240,0,Engenharia,Prometheus,2025-10-22 00:11:48,3
+381,2025-10-22 06:15:39,E-commerce,Erro 5xx,P4,Resolvido,45,720,0,Operações,Service Desk,2025-10-22 07:00:39,1
+382,2025-10-22 08:26:09,BI/Analytics,Incidente de Rede,P2,Resolvido,139,240,0,Engenharia,Service Desk,2025-10-22 10:45:09,3
+383,2025-10-22 12:09:37,API Gateway,Falha de Job,P4,Resolvido,48,720,0,Engenharia,Prometheus,2025-10-22 12:57:37,1
+384,2025-10-22 20:15:23,Data Pipeline,Falha de Job,P2,Resolvido,162,240,0,Engenharia,Zabbix,2025-10-22 22:57:23,3
+385,2025-10-23 04:18:32,BI/Analytics,Incidente de Rede,P3,Resolvido,76,480,0,Operações,Zabbix,2025-10-23 05:34:32,2
+386,2025-10-23 07:42:03,CRM,Indisponibilidade,P4,Resolvido,35,720,0,Operações,Grafana Alert,2025-10-23 08:17:03,1
+387,2025-10-23 09:29:20,Email,Erro 5xx,P2,Resolvido,115,240,0,Produto,Zabbix,2025-10-23 11:24:20,3
+388,2025-10-23 14:32:27,CRM,Indisponibilidade,P3,Resolvido,77,480,0,Engenharia,Zabbix,2025-10-23 15:49:27,2
+389,2025-10-23 20:31:32,Email,Indisponibilidade,P4,Aguardando fornecedor,39,720,0,Dados,Zabbix,,1
+390,2025-10-23 23:38:41,Data Pipeline,Falha de Job,P2,Resolvido,165,240,0,Produto,Synthetic Monitor,2025-10-24 02:23:41,3
+391,2025-10-24 09:08:01,E-commerce,Incidente de Rede,P1,Em andamento,301,180,1,Dados,Zabbix,,5
+392,2025-10-24 11:42:11,API Gateway,Lentidão,P3,Resolvido,79,480,0,Operações,Zabbix,2025-10-24 13:01:11,2
+393,2025-10-24 19:20:58,CRM,Timeout,P2,Resolvido,130,240,0,Produto,Grafana Alert,2025-10-24 21:30:58,3
+394,2025-10-24 20:08:28,ERP,Fila/Backlog,P1,Cancelado,278,180,1,Operações,Prometheus,,5
+395,2025-10-25 01:57:34,ERP,Indisponibilidade,P3,Em andamento,73,480,0,Engenharia,Synthetic Monitor,,2
+396,2025-10-25 04:07:36,CRM,Incidente de Rede,P3,Resolvido,70,480,0,Operações,Synthetic Monitor,2025-10-25 05:17:36,2
+397,2025-10-25 05:49:02,ERP,Falha de Job,P2,Resolvido,141,240,0,Operações,Grafana Alert,2025-10-25 08:10:02,3
+398,2025-10-25 18:24:06,E-commerce,Fila/Backlog,P2,Resolvido,149,240,0,Engenharia,Grafana Alert,2025-10-25 20:53:06,3
+399,2025-10-26 01:12:07,Rede/VPN,Timeout,P4,Resolvido,44,720,0,Engenharia,Grafana Alert,2025-10-26 01:56:07,1
+400,2025-10-26 03:55:34,Rede/VPN,Erro de autenticação,P3,Resolvido,97,480,0,Operações,Zabbix,2025-10-26 05:32:34,2
+401,2025-10-26 04:08:24,Rede/VPN,Falha de Job,P4,Cancelado,50,720,0,Operações,Prometheus,,1
+402,2025-10-26 07:12:56,CRM,Erro de autenticação,P3,Resolvido,65,480,0,Engenharia,Zabbix,2025-10-26 08:17:56,2
+403,2025-10-26 11:14:42,BI/Analytics,Incidente de Rede,P4,Resolvido,36,720,0,Operações,Zabbix,2025-10-26 11:50:42,1
+404,2025-10-26 22:37:06,Data Pipeline,Indisponibilidade,P3,Resolvido,87,480,0,Operações,Service Desk,2025-10-27 00:04:06,2
+405,2025-10-28 01:38:44,E-commerce,Lentidão,P1,Resolvido,310,180,1,Engenharia,Zabbix,2025-10-28 06:48:44,5
+406,2025-10-28 07:11:34,E-commerce,Incidente de Rede,P4,Resolvido,45,720,0,Operações,Zabbix,2025-10-28 07:56:34,1
+407,2025-10-28 11:50:17,Rede/VPN,Erro 5xx,P3,Resolvido,94,480,0,Engenharia,Grafana Alert,2025-10-28 13:24:17,2
+408,2025-10-28 17:03:47,E-commerce,Erro 5xx,P2,Resolvido,156,240,0,Produto,Grafana Alert,2025-10-28 19:39:47,3
+409,2025-10-29 02:35:17,Data Pipeline,Falha de Job,P2,Resolvido,169,240,0,Operações,Zabbix,2025-10-29 05:24:17,3
+410,2025-10-29 09:00:12,BI/Analytics,Lentidão,P3,Resolvido,68,480,0,Operações,Zabbix,2025-10-29 10:08:12,2
+411,2025-10-29 18:24:28,ERP,Fila/Backlog,P1,Resolvido,280,180,1,Operações,Prometheus,2025-10-29 23:04:28,5
+412,2025-10-29 19:06:14,ERP,Erro 5xx,P2,Em andamento,140,240,0,Operações,Prometheus,,3
+413,2025-10-29 21:03:16,BI/Analytics,Lentidão,P2,Resolvido,141,240,0,Operações,Cliente,2025-10-29 23:24:16,3
+414,2025-10-30 06:00:49,Data Pipeline,Incidente de Rede,P3,Resolvido,85,480,0,Dados,Synthetic Monitor,2025-10-30 07:25:49,2
+415,2025-10-30 09:19:49,E-commerce,Lentidão,P3,Resolvido,83,480,0,Engenharia,Grafana Alert,2025-10-30 10:42:49,2
+416,2025-10-30 12:15:23,BI/Analytics,Indisponibilidade,P3,Resolvido,75,480,0,Produto,Grafana Alert,2025-10-30 13:30:23,2
+417,2025-10-31 03:26:05,BI/Analytics,Timeout,P2,Resolvido,135,240,0,Engenharia,Service Desk,2025-10-31 05:41:05,3
+418,2025-11-01 03:19:30,Data Pipeline,Falha de Job,P1,Resolvido,324,180,1,Engenharia,Service Desk,2025-11-01 08:43:30,5
+419,2025-11-01 04:41:59,Data Pipeline,Lentidão,P3,Resolvido,87,480,0,Engenharia,Prometheus,2025-11-01 06:08:59,2
+420,2025-11-01 11:16:18,CRM,Timeout,P2,Aguardando fornecedor,127,240,0,Operações,Zabbix,,3
+421,2025-11-01 14:11:51,ERP,Fila/Backlog,P3,Resolvido,88,480,0,Operações,Grafana Alert,2025-11-01 15:39:51,2
+422,2025-11-01 16:37:02,Data Pipeline,Falha de Job,P1,Resolvido,329,180,1,Operações,Service Desk,2025-11-01 22:06:02,5
+423,2025-11-02 05:18:03,CRM,Lentidão,P1,Resolvido,247,180,1,Operações,Zabbix,2025-11-02 09:25:03,5
+424,2025-11-02 08:49:36,Rede/VPN,Incidente de Rede,P2,Aguardando fornecedor,163,240,0,Operações,Prometheus,,3
+425,2025-11-02 11:18:27,Email,Fila/Backlog,P3,Cancelado,61,480,0,Dados,Prometheus,,2
+426,2025-11-03 08:18:07,ERP,Falha de Job,P2,Resolvido,138,240,0,Dados,Prometheus,2025-11-03 10:36:07,3
+427,2025-11-03 19:13:05,Data Pipeline,Erro 5xx,P3,Resolvido,95,480,0,Operações,Grafana Alert,2025-11-03 20:48:05,2
+428,2025-11-03 22:27:40,E-commerce,Incidente de Rede,P2,Resolvido,148,240,0,Produto,Service Desk,2025-11-04 00:55:40,3
+429,2025-11-04 07:49:54,BI/Analytics,Timeout,P3,Em andamento,79,480,0,Produto,Service Desk,,2
+430,2025-11-04 10:35:05,E-commerce,Lentidão,P3,Resolvido,81,480,0,Produto,Prometheus,2025-11-04 11:56:05,2
+431,2025-11-04 12:56:57,Data Pipeline,Incidente de Rede,P1,Resolvido,321,180,1,Engenharia,Zabbix,2025-11-04 18:17:57,5
+432,2025-11-04 19:17:56,Data Pipeline,Falha de Job,P3,Resolvido,90,480,0,Operações,Cliente,2025-11-04 20:47:56,2
+433,2025-11-04 20:36:02,API Gateway,Erro 5xx,P2,Resolvido,151,240,0,Engenharia,Grafana Alert,2025-11-04 23:07:02,3
+434,2025-11-04 21:10:46,Rede/VPN,Fila/Backlog,P3,Em andamento,82,480,0,Dados,Zabbix,,2
+435,2025-11-06 07:03:55,Rede/VPN,Erro de autenticação,P1,Resolvido,314,180,1,Engenharia,Prometheus,2025-11-06 12:17:55,5
+436,2025-11-06 07:18:55,Data Pipeline,Fila/Backlog,P3,Resolvido,89,480,0,Engenharia,Cliente,2025-11-06 08:47:55,2
+437,2025-11-06 10:19:48,Email,Incidente de Rede,P4,Resolvido,32,720,0,Engenharia,Service Desk,2025-11-06 10:51:48,1
+438,2025-11-06 12:52:23,BI/Analytics,Incidente de Rede,P1,Resolvido,261,180,1,Operações,Cliente,2025-11-06 17:13:23,5
+439,2025-11-06 15:55:41,API Gateway,Lentidão,P3,Resolvido,89,480,0,Operações,Service Desk,2025-11-06 17:24:41,2
+440,2025-11-06 17:25:06,Data Pipeline,Incidente de Rede,P3,Resolvido,101,480,0,Engenharia,Grafana Alert,2025-11-06 19:06:06,2
+441,2025-11-06 18:18:47,ERP,Erro de autenticação,P2,Em andamento,146,240,0,Operações,Grafana Alert,,3
+442,2025-11-06 19:20:33,Email,Timeout,P3,Resolvido,60,480,0,Engenharia,Prometheus,2025-11-06 20:20:33,2
+443,2025-11-06 21:50:32,Data Pipeline,Falha de Job,P3,Resolvido,91,480,0,Produto,Service Desk,2025-11-06 23:21:32,2
+444,2025-11-07 05:33:18,API Gateway,Erro de autenticação,P4,Resolvido,50,720,0,Produto,Service Desk,2025-11-07 06:23:18,1
+445,2025-11-07 17:39:55,ERP,Erro de autenticação,P4,Resolvido,47,720,0,Operações,Zabbix,2025-11-07 18:26:55,1
+446,2025-11-08 23:08:07,BI/Analytics,Erro de autenticação,P1,Resolvido,267,180,1,Dados,Cliente,2025-11-09 03:35:07,5
+447,2025-11-09 01:38:42,API Gateway,Falha de Job,P3,Resolvido,81,480,0,Operações,Grafana Alert,2025-11-09 02:59:42,2
+448,2025-11-09 03:14:04,Rede/VPN,Erro de autenticação,P3,Resolvido,85,480,0,Operações,Zabbix,2025-11-09 04:39:04,2
+449,2025-11-09 03:59:55,E-commerce,Erro 5xx,P2,Resolvido,151,240,0,Operações,Prometheus,2025-11-09 06:30:55,3
+450,2025-11-09 14:37:38,BI/Analytics,Erro 5xx,P2,Resolvido,130,240,0,Engenharia,Cliente,2025-11-09 16:47:38,3
+451,2025-11-09 22:45:03,E-commerce,Lentidão,P4,Resolvido,48,720,0,Dados,Synthetic Monitor,2025-11-09 23:33:03,1
+452,2025-11-10 12:37:24,E-commerce,Erro de autenticação,P1,Resolvido,299,180,1,Operações,Grafana Alert,2025-11-10 17:36:24,5
+453,2025-11-10 15:22:54,BI/Analytics,Indisponibilidade,P3,Em andamento,76,480,0,Dados,Synthetic Monitor,,2
+454,2025-11-10 19:17:35,BI/Analytics,Indisponibilidade,P4,Resolvido,37,720,0,Operações,Cliente,2025-11-10 19:54:35,1
+455,2025-11-11 07:22:34,E-commerce,Timeout,P2,Resolvido,158,240,0,Engenharia,Cliente,2025-11-11 10:00:34,3
+456,2025-11-11 23:03:01,API Gateway,Indisponibilidade,P3,Aguardando fornecedor,97,480,0,Operações,Cliente,,2
+457,2025-11-12 09:05:40,Rede/VPN,Fila/Backlog,P4,Resolvido,48,720,0,Produto,Grafana Alert,2025-11-12 09:53:40,1
+458,2025-11-12 09:54:06,BI/Analytics,Falha de Job,P3,Resolvido,73,480,0,Engenharia,Service Desk,2025-11-12 11:07:06,2
+459,2025-11-12 17:50:42,CRM,Timeout,P2,Resolvido,132,240,0,Engenharia,Service Desk,2025-11-12 20:02:42,3
+460,2025-11-12 19:20:54,Data Pipeline,Erro de autenticação,P1,Resolvido,340,180,1,Operações,Service Desk,2025-11-13 01:00:54,5
+461,2025-11-12 19:39:26,Rede/VPN,Lentidão,P4,Resolvido,43,720,0,Engenharia,Zabbix,2025-11-12 20:22:26,1
+462,2025-11-13 12:15:26,Rede/VPN,Incidente de Rede,P2,Resolvido,161,240,0,Dados,Service Desk,2025-11-13 14:56:26,3
+463,2025-11-14 08:00:17,Email,Falha de Job,P3,Resolvido,61,480,0,Produto,Synthetic Monitor,2025-11-14 09:01:17,2
+464,2025-11-14 11:25:13,Data Pipeline,Fila/Backlog,P1,Resolvido,320,180,1,Engenharia,Prometheus,2025-11-14 16:45:13,5
+465,2025-11-14 21:32:33,ERP,Indisponibilidade,P3,Resolvido,76,480,0,Engenharia,Synthetic Monitor,2025-11-14 22:48:33,2
+466,2025-11-15 02:13:02,BI/Analytics,Indisponibilidade,P4,Resolvido,51,720,0,Operações,Grafana Alert,2025-11-15 03:04:02,1
+467,2025-11-15 03:29:19,BI/Analytics,Erro 5xx,P3,Resolvido,88,480,0,Dados,Prometheus,2025-11-15 04:57:19,2
+468,2025-11-15 17:37:17,Email,Lentidão,P4,Resolvido,40,720,0,Operações,Zabbix,2025-11-15 18:17:17,1
+469,2025-11-15 21:48:23,ERP,Falha de Job,P2,Aguardando fornecedor,140,240,0,Engenharia,Cliente,,3
+470,2025-11-16 06:45:53,E-commerce,Lentidão,P3,Resolvido,107,480,0,Operações,Service Desk,2025-11-16 08:32:53,2
+471,2025-11-16 11:44:24,Rede/VPN,Erro 5xx,P4,Resolvido,46,720,0,Operações,Prometheus,2025-11-16 12:30:24,1
+472,2025-11-16 14:34:26,ERP,Incidente de Rede,P3,Resolvido,74,480,0,Engenharia,Service Desk,2025-11-16 15:48:26,2
+473,2025-11-16 20:46:48,BI/Analytics,Falha de Job,P2,Resolvido,130,240,0,Engenharia,Prometheus,2025-11-16 22:56:48,3
+474,2025-11-17 01:21:48,CRM,Lentidão,P4,Resolvido,50,720,0,Dados,Grafana Alert,2025-11-17 02:11:48,1
+475,2025-11-17 02:32:10,Rede/VPN,Erro de autenticação,P2,Resolvido,166,240,0,Dados,Cliente,2025-11-17 05:18:10,3
+476,2025-11-17 20:36:12,BI/Analytics,Fila/Backlog,P3,Resolvido,96,480,0,Operações,Service Desk,2025-11-17 22:12:12,2
+477,2025-11-17 22:06:02,API Gateway,Timeout,P4,Resolvido,39,720,0,Operações,Service Desk,2025-11-17 22:45:02,1
+478,2025-11-18 04:03:37,CRM,Incidente de Rede,P2,Resolvido,141,240,0,Produto,Service Desk,2025-11-18 06:24:37,3
+479,2025-11-18 14:17:45,Data Pipeline,Falha de Job,P2,Resolvido,166,240,0,Produto,Synthetic Monitor,2025-11-18 17:03:45,3
+480,2025-11-18 20:52:11,Data Pipeline,Incidente de Rede,P1,Resolvido,327,180,1,Produto,Prometheus,2025-11-19 02:19:11,5
+481,2025-11-20 02:07:56,API Gateway,Indisponibilidade,P2,Resolvido,142,240,0,Dados,Prometheus,2025-11-20 04:29:56,3
+482,2025-11-20 03:22:43,Data Pipeline,Lentidão,P2,Resolvido,177,240,0,Engenharia,Zabbix,2025-11-20 06:19:43,3
+483,2025-11-20 12:51:59,BI/Analytics,Fila/Backlog,P3,Resolvido,78,480,0,Operações,Service Desk,2025-11-20 14:09:59,2
+484,2025-11-20 14:19:52,API Gateway,Indisponibilidade,P2,Resolvido,148,240,0,Produto,Service Desk,2025-11-20 16:47:52,3
+485,2025-11-20 22:48:38,E-commerce,Erro 5xx,P3,Resolvido,86,480,0,Engenharia,Service Desk,2025-11-21 00:14:38,2
+486,2025-11-20 23:28:11,CRM,Lentidão,P2,Resolvido,127,240,0,Produto,Prometheus,2025-11-21 01:35:11,3
+487,2025-11-22 06:30:59,API Gateway,Incidente de Rede,P2,Resolvido,145,240,0,Operações,Zabbix,2025-11-22 08:55:59,3
+488,2025-11-22 06:34:57,E-commerce,Indisponibilidade,P2,Aguardando fornecedor,152,240,0,Produto,Service Desk,,3
+489,2025-11-23 12:51:20,E-commerce,Lentidão,P3,Resolvido,76,480,0,Produto,Synthetic Monitor,2025-11-23 14:07:20,2
+490,2025-11-23 15:41:54,Rede/VPN,Lentidão,P3,Resolvido,90,480,0,Operações,Prometheus,2025-11-23 17:11:54,2
+491,2025-11-23 20:51:13,CRM,Lentidão,P2,Resolvido,138,240,0,Engenharia,Prometheus,2025-11-23 23:09:13,3
+492,2025-11-24 02:31:39,BI/Analytics,Fila/Backlog,P4,Cancelado,39,720,0,Operações,Prometheus,,1
+493,2025-11-24 05:24:48,E-commerce,Erro 5xx,P3,Resolvido,84,480,0,Engenharia,Grafana Alert,2025-11-24 06:48:48,2
+494,2025-11-24 13:06:26,ERP,Incidente de Rede,P2,Resolvido,141,240,0,Engenharia,Prometheus,2025-11-24 15:27:26,3
+495,2025-11-24 20:05:07,Email,Erro 5xx,P4,Cancelado,39,720,0,Dados,Prometheus,,1
+496,2025-11-25 01:58:24,BI/Analytics,Fila/Backlog,P2,Resolvido,133,240,0,Operações,Service Desk,2025-11-25 04:11:24,3
+497,2025-11-25 03:47:20,CRM,Timeout,P1,Aguardando fornecedor,246,180,1,Operações,Prometheus,,5
+498,2025-11-25 04:52:54,E-commerce,Timeout,P3,Resolvido,89,480,0,Operações,Grafana Alert,2025-11-25 06:21:54,2
+499,2025-11-25 06:06:41,E-commerce,Falha de Job,P2,Resolvido,154,240,0,Produto,Zabbix,2025-11-25 08:40:41,3
+500,2025-11-25 06:44:22,Data Pipeline,Lentidão,P2,Resolvido,183,240,0,Operações,Synthetic Monitor,2025-11-25 09:47:22,3
+501,2025-11-25 14:28:05,API Gateway,Fila/Backlog,P3,Resolvido,79,480,0,Engenharia,Grafana Alert,2025-11-25 15:47:05,2
+502,2025-11-25 17:29:23,E-commerce,Falha de Job,P2,Aguardando fornecedor,150,240,0,Operações,Prometheus,,3
+503,2025-11-25 19:13:38,ERP,Falha de Job,P3,Resolvido,84,480,0,Operações,Zabbix,2025-11-25 20:37:38,2
+504,2025-11-26 09:05:17,API Gateway,Fila/Backlog,P4,Cancelado,48,720,0,Produto,Service Desk,,1
+505,2025-11-27 01:20:48,BI/Analytics,Timeout,P3,Resolvido,77,480,0,Engenharia,Cliente,2025-11-27 02:37:48,2
+506,2025-11-27 01:48:32,Rede/VPN,Falha de Job,P3,Resolvido,93,480,0,Dados,Zabbix,2025-11-27 03:21:32,2
+507,2025-11-27 09:02:27,Data Pipeline,Fila/Backlog,P3,Aguardando fornecedor,85,480,0,Engenharia,Zabbix,,2
+508,2025-11-28 18:20:45,ERP,Incidente de Rede,P4,Resolvido,42,720,0,Engenharia,Zabbix,2025-11-28 19:02:45,1
+509,2025-11-29 05:52:47,E-commerce,Lentidão,P2,Aguardando fornecedor,153,240,0,Engenharia,Service Desk,,3
+510,2025-11-29 05:57:07,CRM,Erro 5xx,P2,Resolvido,125,240,0,Engenharia,Synthetic Monitor,2025-11-29 08:02:07,3
+511,2025-11-29 09:36:22,Email,Indisponibilidade,P3,Resolvido,63,480,0,Operações,Grafana Alert,2025-11-29 10:39:22,2
+512,2025-11-29 19:51:35,BI/Analytics,Indisponibilidade,P3,Resolvido,83,480,0,Engenharia,Prometheus,2025-11-29 21:14:35,2
+513,2025-11-29 20:39:15,BI/Analytics,Erro de autenticação,P2,Resolvido,137,240,0,Engenharia,Service Desk,2025-11-29 22:56:15,3
+514,2025-11-30 14:58:57,BI/Analytics,Lentidão,P3,Resolvido,68,480,0,Operações,Service Desk,2025-11-30 16:06:57,2
+515,2025-11-30 23:39:54,BI/Analytics,Erro de autenticação,P1,Resolvido,257,180,1,Engenharia,Prometheus,2025-12-01 03:56:54,5
+516,2025-12-01 06:12:55,BI/Analytics,Erro de autenticação,P4,Resolvido,54,720,0,Produto,Zabbix,2025-12-01 07:06:55,1
+517,2025-12-01 12:07:47,ERP,Fila/Backlog,P2,Resolvido,142,240,0,Engenharia,Prometheus,2025-12-01 14:29:47,3
+518,2025-12-01 13:33:04,E-commerce,Incidente de Rede,P1,Em andamento,295,180,1,Operações,Service Desk,,5
+519,2025-12-01 18:49:40,CRM,Falha de Job,P1,Resolvido,249,180,1,Engenharia,Service Desk,2025-12-01 22:58:40,5
+520,2025-12-01 21:14:36,Data Pipeline,Erro de autenticação,P2,Resolvido,161,240,0,Dados,Service Desk,2025-12-01 23:55:36,3
+521,2025-12-01 22:42:34,ERP,Erro 5xx,P2,Cancelado,152,240,0,Operações,Cliente,,3
+522,2025-12-02 02:53:52,Email,Falha de Job,P1,Resolvido,224,180,1,Produto,Prometheus,2025-12-02 06:37:52,5
+523,2025-12-02 05:53:22,Data Pipeline,Indisponibilidade,P2,Resolvido,176,240,0,Operações,Prometheus,2025-12-02 08:49:22,3
+524,2025-12-02 12:13:33,Data Pipeline,Fila/Backlog,P2,Resolvido,166,240,0,Operações,Zabbix,2025-12-02 14:59:33,3
+525,2025-12-03 01:40:03,E-commerce,Erro de autenticação,P2,Resolvido,164,240,0,Dados,Cliente,2025-12-03 04:24:03,3
+526,2025-12-03 09:31:27,E-commerce,Lentidão,P2,Resolvido,155,240,0,Produto,Service Desk,2025-12-03 12:06:27,3
+527,2025-12-03 15:15:17,E-commerce,Fila/Backlog,P2,Resolvido,159,240,0,Produto,Prometheus,2025-12-03 17:54:17,3
+528,2025-12-03 16:49:07,BI/Analytics,Erro 5xx,P2,Resolvido,140,240,0,Operações,Zabbix,2025-12-03 19:09:07,3
+529,2025-12-03 17:24:59,Data Pipeline,Lentidão,P1,Resolvido,326,180,1,Dados,Service Desk,2025-12-03 22:50:59,5
+530,2025-12-03 23:01:58,Rede/VPN,Timeout,P1,Resolvido,312,180,1,Operações,Service Desk,2025-12-04 04:13:58,5
+531,2025-12-05 05:12:12,CRM,Lentidão,P2,Resolvido,129,240,0,Engenharia,Service Desk,2025-12-05 07:21:12,3
+532,2025-12-05 05:26:59,CRM,Timeout,P3,Resolvido,86,480,0,Operações,Prometheus,2025-12-05 06:52:59,2
+533,2025-12-05 06:39:11,API Gateway,Lentidão,P4,Resolvido,41,720,0,Operações,Synthetic Monitor,2025-12-05 07:20:11,1
+534,2025-12-05 14:12:36,Email,Erro de autenticação,P4,Em andamento,37,720,0,Engenharia,Service Desk,,1
+535,2025-12-05 22:13:06,Email,Falha de Job,P3,Resolvido,64,480,0,Operações,Service Desk,2025-12-05 23:17:06,2
+536,2025-12-06 08:08:05,E-commerce,Lentidão,P3,Resolvido,84,480,0,Engenharia,Service Desk,2025-12-06 09:32:05,2
+537,2025-12-06 11:12:59,BI/Analytics,Falha de Job,P2,Resolvido,134,240,0,Operações,Synthetic Monitor,2025-12-06 13:26:59,3
+538,2025-12-06 14:50:43,E-commerce,Timeout,P3,Resolvido,84,480,0,Engenharia,Synthetic Monitor,2025-12-06 16:14:43,2
+539,2025-12-07 02:13:08,BI/Analytics,Incidente de Rede,P3,Resolvido,72,480,0,Engenharia,Service Desk,2025-12-07 03:25:08,2
+540,2025-12-07 04:11:04,ERP,Lentidão,P4,Resolvido,38,720,0,Engenharia,Grafana Alert,2025-12-07 04:49:04,1
+541,2025-12-07 04:34:09,CRM,Timeout,P4,Cancelado,40,720,0,Operações,Grafana Alert,,1
+542,2025-12-07 06:18:38,Email,Incidente de Rede,P3,Resolvido,60,480,0,Engenharia,Cliente,2025-12-07 07:18:38,2
+543,2025-12-07 22:29:11,E-commerce,Falha de Job,P3,Em andamento,76,480,0,Dados,Service Desk,,2
+544,2025-12-09 01:39:11,API Gateway,Lentidão,P3,Resolvido,80,480,0,Operações,Zabbix,2025-12-09 02:59:11,2
+545,2025-12-09 04:38:09,API Gateway,Falha de Job,P2,Resolvido,151,240,0,Operações,Zabbix,2025-12-09 07:09:09,3
+546,2025-12-09 13:06:42,E-commerce,Indisponibilidade,P4,Resolvido,49,720,0,Engenharia,Synthetic Monitor,2025-12-09 13:55:42,1
+547,2025-12-09 15:37:11,Rede/VPN,Fila/Backlog,P1,Resolvido,313,180,1,Operações,Cliente,2025-12-09 20:50:11,5
+548,2025-12-09 18:56:42,BI/Analytics,Erro de autenticação,P4,Em andamento,35,720,0,Engenharia,Synthetic Monitor,,1
+549,2025-12-10 07:58:09,BI/Analytics,Fila/Backlog,P3,Aguardando fornecedor,68,480,0,Engenharia,Grafana Alert,,2
+550,2025-12-10 11:04:33,CRM,Fila/Backlog,P1,Em andamento,267,180,1,Operações,Cliente,,5
+551,2025-12-10 12:30:42,Data Pipeline,Indisponibilidade,P3,Resolvido,84,480,0,Engenharia,Cliente,2025-12-10 13:54:42,2
+552,2025-12-11 08:03:01,E-commerce,Fila/Backlog,P1,Resolvido,302,180,1,Engenharia,Prometheus,2025-12-11 13:05:01,5
+553,2025-12-11 14:21:38,E-commerce,Incidente de Rede,P3,Resolvido,79,480,0,Operações,Zabbix,2025-12-11 15:40:38,2
+554,2025-12-12 11:54:48,E-commerce,Erro de autenticação,P3,Em andamento,82,480,0,Dados,Synthetic Monitor,,2
+555,2025-12-13 23:23:12,BI/Analytics,Erro 5xx,P3,Resolvido,70,480,0,Operações,Zabbix,2025-12-14 00:33:12,2
+556,2025-12-14 07:38:40,BI/Analytics,Incidente de Rede,P4,Resolvido,45,720,0,Produto,Service Desk,2025-12-14 08:23:40,1
+557,2025-12-14 08:34:54,Email,Indisponibilidade,P1,Resolvido,227,180,1,Engenharia,Service Desk,2025-12-14 12:21:54,5
+558,2025-12-14 10:54:48,Data Pipeline,Erro de autenticação,P2,Resolvido,164,240,0,Operações,Service Desk,2025-12-14 13:38:48,3
+559,2025-12-14 12:29:20,Data Pipeline,Fila/Backlog,P3,Resolvido,84,480,0,Engenharia,Prometheus,2025-12-14 13:53:20,2
+560,2025-12-14 21:58:11,Data Pipeline,Erro de autenticação,P1,Em andamento,323,180,1,Operações,Service Desk,,5
+561,2025-12-15 00:33:08,Data Pipeline,Incidente de Rede,P3,Em andamento,83,480,0,Produto,Prometheus,,2
+562,2025-12-15 07:46:54,API Gateway,Erro de autenticação,P2,Aguardando fornecedor,150,240,0,Operações,Cliente,,3
+563,2025-12-15 09:57:36,E-commerce,Incidente de Rede,P2,Resolvido,181,240,0,Engenharia,Prometheus,2025-12-15 12:58:36,3
+564,2025-12-15 11:17:50,E-commerce,Indisponibilidade,P3,Resolvido,92,480,0,Engenharia,Service Desk,2025-12-15 12:49:50,2
+565,2025-12-15 14:05:48,BI/Analytics,Timeout,P4,Resolvido,46,720,0,Engenharia,Cliente,2025-12-15 14:51:48,1
+566,2025-12-15 15:21:20,API Gateway,Fila/Backlog,P2,Resolvido,148,240,0,Dados,Prometheus,2025-12-15 17:49:20,3
+567,2025-12-15 19:27:37,BI/Analytics,Lentidão,P4,Resolvido,35,720,0,Engenharia,Prometheus,2025-12-15 20:02:37,1
+568,2025-12-15 19:58:59,E-commerce,Lentidão,P3,Resolvido,77,480,0,Engenharia,Service Desk,2025-12-15 21:15:59,2
+569,2025-12-16 08:47:04,Data Pipeline,Timeout,P2,Resolvido,175,240,0,Engenharia,Zabbix,2025-12-16 11:42:04,3
+570,2025-12-16 15:54:21,E-commerce,Timeout,P3,Resolvido,79,480,0,Dados,Prometheus,2025-12-16 17:13:21,2
+571,2025-12-16 20:06:18,E-commerce,Fila/Backlog,P3,Resolvido,79,480,0,Engenharia,Grafana Alert,2025-12-16 21:25:18,2
+572,2025-12-17 02:01:07,ERP,Indisponibilidade,P2,Resolvido,141,240,0,Dados,Synthetic Monitor,2025-12-17 04:22:07,3
+573,2025-12-17 06:53:24,ERP,Fila/Backlog,P3,Resolvido,72,480,0,Operações,Service Desk,2025-12-17 08:05:24,2
+574,2025-12-17 10:17:08,BI/Analytics,Incidente de Rede,P2,Aguardando fornecedor,131,240,0,Produto,Grafana Alert,,3
+575,2025-12-17 11:36:59,CRM,Indisponibilidade,P2,Resolvido,130,240,0,Engenharia,Synthetic Monitor,2025-12-17 13:46:59,3
+576,2025-12-18 11:53:06,Data Pipeline,Erro de autenticação,P3,Em andamento,84,480,0,Operações,Grafana Alert,,2
+577,2025-12-18 16:40:09,API Gateway,Erro de autenticação,P3,Resolvido,76,480,0,Operações,Grafana Alert,2025-12-18 17:56:09,2
+578,2025-12-18 18:07:20,API Gateway,Incidente de Rede,P4,Resolvido,41,720,0,Dados,Grafana Alert,2025-12-18 18:48:20,1
+579,2025-12-18 21:29:07,Data Pipeline,Erro 5xx,P2,Resolvido,169,240,0,Produto,Prometheus,2025-12-19 00:18:07,3
+580,2025-12-18 23:10:05,E-commerce,Erro de autenticação,P4,Em andamento,45,720,0,Operações,Prometheus,,1
+581,2025-12-18 23:18:27,BI/Analytics,Timeout,P3,Resolvido,72,480,0,Operações,Service Desk,2025-12-19 00:30:27,2
+582,2025-12-19 02:21:06,Email,Indisponibilidade,P4,Resolvido,40,720,0,Produto,Zabbix,2025-12-19 03:01:06,1
+583,2025-12-19 06:28:19,Rede/VPN,Falha de Job,P4,Resolvido,47,720,0,Engenharia,Service Desk,2025-12-19 07:15:19,1
+584,2025-12-19 06:59:47,API Gateway,Falha de Job,P2,Resolvido,147,240,0,Dados,Prometheus,2025-12-19 09:26:47,3
+585,2025-12-19 10:39:46,E-commerce,Timeout,P3,Resolvido,85,480,0,Dados,Grafana Alert,2025-12-19 12:04:46,2
+586,2025-12-19 10:59:28,BI/Analytics,Timeout,P2,Resolvido,140,240,0,Engenharia,Zabbix,2025-12-19 13:19:28,3
+587,2025-12-20 11:07:01,CRM,Timeout,P3,Resolvido,69,480,0,Engenharia,Service Desk,2025-12-20 12:16:01,2
+588,2025-12-20 18:50:08,ERP,Falha de Job,P3,Resolvido,76,480,0,Operações,Service Desk,2025-12-20 20:06:08,2
+589,2025-12-21 01:48:27,CRM,Incidente de Rede,P2,Resolvido,127,240,0,Dados,Prometheus,2025-12-21 03:55:27,3
+590,2025-12-21 05:50:43,Email,Erro de autenticação,P4,Resolvido,34,720,0,Operações,Zabbix,2025-12-21 06:24:43,1
+591,2025-12-21 06:07:28,Data Pipeline,Erro de autenticação,P1,Em andamento,327,180,1,Operações,Prometheus,,5
+592,2025-12-21 16:14:58,Email,Timeout,P3,Em andamento,66,480,0,Dados,Cliente,,2
+593,2025-12-21 17:27:52,Email,Lentidão,P3,Resolvido,67,480,0,Dados,Prometheus,2025-12-21 18:34:52,2
+594,2025-12-22 18:40:20,E-commerce,Falha de Job,P1,Resolvido,300,180,1,Operações,Service Desk,2025-12-22 23:40:20,5
+595,2025-12-23 17:41:33,BI/Analytics,Falha de Job,P3,Resolvido,73,480,0,Engenharia,Prometheus,2025-12-23 18:54:33,2
+596,2025-12-23 21:01:57,API Gateway,Timeout,P3,Resolvido,83,480,0,Produto,Prometheus,2025-12-23 22:24:57,2
+597,2025-12-23 23:26:12,Rede/VPN,Erro 5xx,P1,Resolvido,316,180,1,Operações,Service Desk,2025-12-24 04:42:12,5
+598,2025-12-24 07:07:12,ERP,Erro 5xx,P3,Resolvido,82,480,0,Operações,Grafana Alert,2025-12-24 08:29:12,2
+599,2025-12-24 14:01:33,BI/Analytics,Erro de autenticação,P2,Aguardando fornecedor,136,240,0,Operações,Zabbix,,3
+600,2025-12-24 21:46:44,CRM,Timeout,P3,Resolvido,80,480,0,Engenharia,Synthetic Monitor,2025-12-24 23:06:44,2
+601,2025-12-25 05:31:31,ERP,Falha de Job,P1,Em andamento,275,180,1,Produto,Zabbix,,5
+602,2025-12-25 07:13:46,API Gateway,Timeout,P4,Resolvido,48,720,0,Engenharia,Prometheus,2025-12-25 08:01:46,1
+603,2025-12-25 11:30:49,E-commerce,Incidente de Rede,P4,Resolvido,48,720,0,Operações,Grafana Alert,2025-12-25 12:18:49,1
+604,2025-12-25 12:20:21,E-commerce,Incidente de Rede,P2,Resolvido,155,240,0,Dados,Grafana Alert,2025-12-25 14:55:21,3
+605,2025-12-25 18:08:07,Rede/VPN,Timeout,P2,Resolvido,157,240,0,Engenharia,Cliente,2025-12-25 20:45:07,3
+606,2025-12-25 18:40:00,API Gateway,Erro 5xx,P3,Resolvido,83,480,0,Dados,Zabbix,2025-12-25 20:03:00,2
+607,2025-12-26 03:21:17,BI/Analytics,Fila/Backlog,P3,Resolvido,104,480,0,Operações,Synthetic Monitor,2025-12-26 05:05:17,2
+608,2025-12-26 07:49:45,CRM,Erro de autenticação,P3,Resolvido,68,480,0,Engenharia,Service Desk,2025-12-26 08:57:45,2
+609,2025-12-26 16:58:32,Rede/VPN,Timeout,P2,Resolvido,160,240,0,Engenharia,Synthetic Monitor,2025-12-26 19:38:32,3
+610,2025-12-27 00:00:13,API Gateway,Falha de Job,P1,Resolvido,284,180,1,Operações,Cliente,2025-12-27 04:44:13,5
+611,2025-12-27 02:33:54,Rede/VPN,Erro 5xx,P4,Resolvido,45,720,0,Operações,Synthetic Monitor,2025-12-27 03:18:54,1
+612,2025-12-27 13:23:14,Data Pipeline,Fila/Backlog,P3,Em andamento,100,480,0,Operações,Service Desk,,2
+613,2025-12-27 15:25:17,API Gateway,Indisponibilidade,P4,Resolvido,42,720,0,Operações,Prometheus,2025-12-27 16:07:17,1
+614,2025-12-28 08:35:24,BI/Analytics,Timeout,P3,Resolvido,71,480,0,Produto,Grafana Alert,2025-12-28 09:46:24,2
+615,2025-12-28 14:02:21,CRM,Erro de autenticação,P4,Resolvido,35,720,0,Operações,Service Desk,2025-12-28 14:37:21,1
+616,2025-12-28 16:05:06,E-commerce,Erro de autenticação,P1,Resolvido,295,180,1,Operações,Grafana Alert,2025-12-28 21:00:06,5
+617,2025-12-28 17:27:06,Rede/VPN,Fila/Backlog,P1,Aguardando fornecedor,304,180,1,Engenharia,Service Desk,,5
+618,2025-12-28 20:07:51,Email,Lentidão,P4,Resolvido,41,720,0,Operações,Zabbix,2025-12-28 20:48:51,1
+619,2025-12-29 00:43:07,ERP,Fila/Backlog,P4,Resolvido,74,720,0,Operações,Cliente,2025-12-29 01:57:07,1
+620,2025-12-29 01:04:06,API Gateway,Timeout,P2,Resolvido,146,240,0,Engenharia,Prometheus,2025-12-29 03:30:06,3
+621,2025-12-29 03:05:57,BI/Analytics,Erro 5xx,P2,Resolvido,130,240,0,Operações,Synthetic Monitor,2025-12-29 05:15:57,3
+622,2025-12-29 07:46:03,Rede/VPN,Lentidão,P3,Resolvido,91,480,0,Operações,Zabbix,2025-12-29 09:17:03,2
+623,2025-12-29 13:39:03,BI/Analytics,Erro de autenticação,P3,Resolvido,70,480,0,Operações,Zabbix,2025-12-29 14:49:03,2
+624,2025-12-29 14:16:11,Data Pipeline,Lentidão,P2,Resolvido,175,240,0,Operações,Cliente,2025-12-29 17:11:11,3
+625,2025-12-29 20:44:42,Rede/VPN,Erro 5xx,P4,Resolvido,46,720,0,Produto,Cliente,2025-12-29 21:30:42,1
+626,2025-12-29 22:04:46,CRM,Timeout,P2,Resolvido,127,240,0,Operações,Service Desk,2025-12-30 00:11:46,3
+627,2025-12-30 01:33:46,BI/Analytics,Indisponibilidade,P3,Resolvido,72,480,0,Operações,Synthetic Monitor,2025-12-30 02:45:46,2
+628,2025-12-30 08:12:08,CRM,Timeout,P1,Em andamento,255,180,1,Dados,Prometheus,,5
+629,2025-12-30 08:48:21,Rede/VPN,Lentidão,P1,Resolvido,309,180,1,Dados,Cliente,2025-12-30 13:57:21,5
+630,2025-12-30 13:23:01,API Gateway,Incidente de Rede,P3,Resolvido,77,480,0,Operações,Prometheus,2025-12-30 14:40:01,2
+631,2025-12-30 13:35:41,Data Pipeline,Timeout,P2,Em andamento,165,240,0,Operações,Service Desk,,3
+632,2025-12-31 01:11:18,Rede/VPN,Erro 5xx,P3,Resolvido,80,480,0,Produto,Grafana Alert,2025-12-31 02:31:18,2
+633,2025-12-31 21:28:55,Data Pipeline,Fila/Backlog,P1,Resolvido,324,180,1,Engenharia,Zabbix,2026-01-01 02:52:55,5
+634,2025-12-31 22:02:34,BI/Analytics,Indisponibilidade,P4,Resolvido,36,720,0,Engenharia,Service Desk,2025-12-31 22:38:34,1
+635,2026-01-01 02:06:52,API Gateway,Indisponibilidade,P3,Cancelado,77,480,0,Operações,Service Desk,,2
+636,2026-01-01 10:04:24,Rede/VPN,Incidente de Rede,P4,Resolvido,52,720,0,Operações,Zabbix,2026-01-01 10:56:24,1
+637,2026-01-01 11:11:57,CRM,Falha de Job,P2,Resolvido,132,240,0,Produto,Synthetic Monitor,2026-01-01 13:23:57,3
+638,2026-01-01 11:48:04,API Gateway,Lentidão,P2,Resolvido,151,240,0,Dados,Service Desk,2026-01-01 14:19:04,3
+639,2026-01-01 14:20:45,API Gateway,Erro 5xx,P2,Resolvido,148,240,0,Dados,Zabbix,2026-01-01 16:48:45,3
+640,2026-01-01 20:40:39,E-commerce,Lentidão,P3,Resolvido,90,480,0,Operações,Service Desk,2026-01-01 22:10:39,2
+641,2026-01-01 20:49:10,ERP,Erro de autenticação,P2,Resolvido,148,240,0,Engenharia,Prometheus,2026-01-01 23:17:10,3
+642,2026-01-02 10:11:40,Rede/VPN,Erro 5xx,P1,Aguardando fornecedor,312,180,1,Operações,Zabbix,,5
+643,2026-01-02 18:16:41,Rede/VPN,Erro 5xx,P2,Resolvido,166,240,0,Engenharia,Service Desk,2026-01-02 21:02:41,3
+644,2026-01-02 19:19:23,Rede/VPN,Fila/Backlog,P2,Resolvido,165,240,0,Dados,Zabbix,2026-01-02 22:04:23,3
+645,2026-01-03 01:40:48,ERP,Lentidão,P2,Resolvido,140,240,0,Produto,Zabbix,2026-01-03 04:00:48,3
+646,2026-01-03 07:40:05,CRM,Incidente de Rede,P2,Aguardando fornecedor,125,240,0,Operações,Service Desk,,3
+647,2026-01-03 13:21:55,E-commerce,Timeout,P2,Resolvido,156,240,0,Engenharia,Zabbix,2026-01-03 15:57:55,3
+648,2026-01-03 14:40:53,Email,Falha de Job,P3,Resolvido,67,480,0,Produto,Cliente,2026-01-03 15:47:53,2
+649,2026-01-03 14:51:13,BI/Analytics,Lentidão,P2,Em andamento,143,240,0,Engenharia,Cliente,,3
+650,2026-01-03 16:55:40,E-commerce,Timeout,P2,Resolvido,150,240,0,Operações,Zabbix,2026-01-03 19:25:40,3
+651,2026-01-03 17:40:41,Rede/VPN,Falha de Job,P3,Em andamento,81,480,0,Dados,Service Desk,,2
+652,2026-01-04 08:42:09,E-commerce,Lentidão,P3,Resolvido,85,480,0,Operações,Zabbix,2026-01-04 10:07:09,2
+653,2026-01-04 12:20:39,CRM,Falha de Job,P2,Resolvido,130,240,0,Operações,Service Desk,2026-01-04 14:30:39,3
+654,2026-01-04 14:37:22,E-commerce,Erro 5xx,P3,Em andamento,76,480,0,Operações,Zabbix,,2
+655,2026-01-05 20:27:55,CRM,Falha de Job,P4,Resolvido,42,720,0,Operações,Synthetic Monitor,2026-01-05 21:09:55,1
+656,2026-01-06 10:39:17,Rede/VPN,Erro de autenticação,P3,Resolvido,79,480,0,Operações,Prometheus,2026-01-06 11:58:17,2
+657,2026-01-06 13:41:32,BI/Analytics,Falha de Job,P4,Resolvido,38,720,0,Engenharia,Service Desk,2026-01-06 14:19:32,1
+658,2026-01-07 15:05:00,E-commerce,Lentidão,P3,Resolvido,92,480,0,Operações,Zabbix,2026-01-07 16:37:00,2
+659,2026-01-07 21:08:11,Data Pipeline,Erro de autenticação,P1,Resolvido,337,180,1,Operações,Prometheus,2026-01-08 02:45:11,5
+660,2026-01-08 07:43:48,Rede/VPN,Erro 5xx,P3,Resolvido,80,480,0,Operações,Grafana Alert,2026-01-08 09:03:48,2
+661,2026-01-08 11:49:28,BI/Analytics,Lentidão,P3,Resolvido,71,480,0,Operações,Service Desk,2026-01-08 13:00:28,2
+662,2026-01-08 14:54:39,Data Pipeline,Erro 5xx,P4,Resolvido,49,720,0,Dados,Synthetic Monitor,2026-01-08 15:43:39,1
+663,2026-01-08 15:28:24,E-commerce,Erro de autenticação,P3,Resolvido,96,480,0,Dados,Zabbix,2026-01-08 17:04:24,2
+664,2026-01-08 16:47:36,Data Pipeline,Lentidão,P1,Em andamento,320,180,1,Operações,Zabbix,,5
+665,2026-01-09 00:15:01,CRM,Timeout,P3,Resolvido,68,480,0,Engenharia,Prometheus,2026-01-09 01:23:01,2
+666,2026-01-09 03:31:01,BI/Analytics,Fila/Backlog,P2,Resolvido,148,240,0,Engenharia,Grafana Alert,2026-01-09 05:59:01,3
+667,2026-01-09 10:15:30,API Gateway,Falha de Job,P3,Resolvido,77,480,0,Dados,Cliente,2026-01-09 11:32:30,2
+668,2026-01-09 12:16:09,Rede/VPN,Timeout,P3,Resolvido,89,480,0,Operações,Synthetic Monitor,2026-01-09 13:45:09,2
+669,2026-01-09 18:58:30,ERP,Lentidão,P3,Resolvido,71,480,0,Operações,Cliente,2026-01-09 20:09:30,2
+670,2026-01-09 19:38:07,API Gateway,Indisponibilidade,P4,Resolvido,44,720,0,Produto,Zabbix,2026-01-09 20:22:07,1
+671,2026-01-10 02:01:21,BI/Analytics,Erro de autenticação,P3,Resolvido,67,480,0,Dados,Grafana Alert,2026-01-10 03:08:21,2
+672,2026-01-10 04:21:07,Data Pipeline,Erro de autenticação,P3,Aguardando fornecedor,84,480,0,Engenharia,Service Desk,,2
+673,2026-01-10 04:40:41,API Gateway,Lentidão,P3,Em andamento,84,480,0,Produto,Prometheus,,2
+674,2026-01-10 08:41:50,BI/Analytics,Falha de Job,P4,Resolvido,41,720,0,Operações,Service Desk,2026-01-10 09:22:50,1
+675,2026-01-10 10:01:59,BI/Analytics,Fila/Backlog,P4,Em andamento,40,720,0,Engenharia,Prometheus,,1
+676,2026-01-11 05:08:44,CRM,Timeout,P1,Em andamento,247,180,1,Dados,Prometheus,,5
+677,2026-01-11 19:43:05,Data Pipeline,Indisponibilidade,P3,Resolvido,87,480,0,Produto,Cliente,2026-01-11 21:10:05,2
+678,2026-01-12 01:32:18,API Gateway,Falha de Job,P2,Resolvido,150,240,0,Engenharia,Prometheus,2026-01-12 04:02:18,3
+679,2026-01-12 01:53:17,Rede/VPN,Lentidão,P4,Resolvido,54,720,0,Produto,Synthetic Monitor,2026-01-12 02:47:17,1
+680,2026-01-12 06:32:25,CRM,Erro de autenticação,P3,Resolvido,63,480,0,Produto,Prometheus,2026-01-12 07:35:25,2
+681,2026-01-12 17:01:31,E-commerce,Erro de autenticação,P3,Resolvido,79,480,0,Engenharia,Zabbix,2026-01-12 18:20:31,2
+682,2026-01-13 01:12:23,BI/Analytics,Falha de Job,P2,Resolvido,137,240,0,Engenharia,Prometheus,2026-01-13 03:29:23,3
+683,2026-01-13 04:32:18,BI/Analytics,Erro 5xx,P2,Resolvido,136,240,0,Dados,Zabbix,2026-01-13 06:48:18,3
+684,2026-01-13 08:24:13,Email,Lentidão,P3,Em andamento,66,480,0,Produto,Service Desk,,2
+685,2026-01-13 11:58:55,BI/Analytics,Erro 5xx,P2,Resolvido,137,240,0,Operações,Zabbix,2026-01-13 14:15:55,3
+686,2026-01-13 20:47:05,Rede/VPN,Erro 5xx,P1,Resolvido,309,180,1,Produto,Service Desk,2026-01-14 01:56:05,5
+687,2026-01-14 03:33:47,Email,Lentidão,P4,Resolvido,35,720,0,Operações,Cliente,2026-01-14 04:08:47,1
+688,2026-01-14 07:46:17,Email,Lentidão,P3,Resolvido,63,480,0,Operações,Grafana Alert,2026-01-14 08:49:17,2
+689,2026-01-14 11:06:03,API Gateway,Lentidão,P2,Resolvido,156,240,0,Operações,Zabbix,2026-01-14 13:42:03,3
+690,2026-01-14 23:44:53,API Gateway,Erro de autenticação,P2,Em andamento,145,240,0,Produto,Grafana Alert,,3
+691,2026-01-15 04:08:00,E-commerce,Erro 5xx,P4,Em andamento,46,720,0,Operações,Cliente,,1
+692,2026-01-15 09:05:07,Rede/VPN,Erro de autenticação,P3,Em andamento,86,480,0,Operações,Service Desk,,2
+693,2026-01-15 12:22:31,CRM,Timeout,P3,Em andamento,82,480,0,Engenharia,Zabbix,,2
+694,2026-01-15 17:37:41,E-commerce,Lentidão,P2,Aguardando fornecedor,153,240,0,Operações,Service Desk,,3
+695,2026-01-15 22:57:42,Data Pipeline,Incidente de Rede,P2,Resolvido,172,240,0,Engenharia,Grafana Alert,2026-01-16 01:49:42,3
+696,2026-01-16 02:57:57,API Gateway,Falha de Job,P1,Resolvido,295,180,1,Dados,Prometheus,2026-01-16 07:52:57,5
+697,2026-01-16 04:40:23,E-commerce,Lentidão,P3,Resolvido,82,480,0,Engenharia,Zabbix,2026-01-16 06:02:23,2
+698,2026-01-16 16:29:01,Email,Erro 5xx,P1,Resolvido,225,180,1,Operações,Synthetic Monitor,2026-01-16 20:14:01,5
+699,2026-01-17 12:30:08,BI/Analytics,Lentidão,P1,Resolvido,260,180,1,Operações,Zabbix,2026-01-17 16:50:08,5
+700,2026-01-18 06:11:16,E-commerce,Erro 5xx,P3,Resolvido,81,480,0,Engenharia,Prometheus,2026-01-18 07:32:16,2
+701,2026-01-18 07:34:13,ERP,Erro 5xx,P4,Aguardando fornecedor,48,720,0,Engenharia,Zabbix,,1
+702,2026-01-19 21:33:41,CRM,Lentidão,P3,Resolvido,71,480,0,Operações,Service Desk,2026-01-19 22:44:41,2
+703,2026-01-20 00:01:39,Email,Indisponibilidade,P3,Aguardando fornecedor,65,480,0,Produto,Grafana Alert,,2
+704,2026-01-20 16:20:29,Email,Erro de autenticação,P3,Resolvido,60,480,0,Engenharia,Prometheus,2026-01-20 17:20:29,2
+705,2026-01-21 12:55:45,E-commerce,Timeout,P3,Resolvido,78,480,0,Operações,Grafana Alert,2026-01-21 14:13:45,2
+706,2026-01-22 14:53:44,Email,Erro 5xx,P2,Resolvido,137,240,0,Engenharia,Service Desk,2026-01-22 17:10:44,3
+707,2026-01-22 23:46:14,ERP,Falha de Job,P3,Resolvido,75,480,0,Operações,Prometheus,2026-01-23 01:01:14,2
+708,2026-01-23 06:36:04,API Gateway,Erro 5xx,P3,Resolvido,76,480,0,Operações,Synthetic Monitor,2026-01-23 07:52:04,2
+709,2026-01-23 15:55:57,BI/Analytics,Incidente de Rede,P3,Resolvido,83,480,0,Engenharia,Prometheus,2026-01-23 17:18:57,2
+710,2026-01-23 20:51:32,E-commerce,Lentidão,P4,Aguardando fornecedor,48,720,0,Operações,Prometheus,,1
+711,2026-01-23 22:09:46,E-commerce,Fila/Backlog,P4,Resolvido,49,720,0,Engenharia,Synthetic Monitor,2026-01-23 22:58:46,1
+712,2026-01-24 04:53:54,API Gateway,Falha de Job,P1,Resolvido,285,180,1,Produto,Cliente,2026-01-24 09:38:54,5
+713,2026-01-24 06:42:39,Data Pipeline,Indisponibilidade,P2,Resolvido,165,240,0,Operações,Prometheus,2026-01-24 09:27:39,3
+714,2026-01-24 07:16:23,BI/Analytics,Incidente de Rede,P2,Resolvido,135,240,0,Dados,Cliente,2026-01-24 09:31:23,3
+715,2026-01-24 21:49:23,BI/Analytics,Erro 5xx,P2,Resolvido,131,240,0,Operações,Service Desk,2026-01-25 00:00:23,3
+716,2026-01-25 08:33:06,ERP,Erro de autenticação,P2,Resolvido,142,240,0,Operações,Prometheus,2026-01-25 10:55:06,3
+717,2026-01-25 10:06:17,E-commerce,Timeout,P2,Resolvido,156,240,0,Dados,Cliente,2026-01-25 12:42:17,3
+718,2026-01-25 22:39:41,Email,Timeout,P3,Resolvido,79,480,0,Engenharia,Service Desk,2026-01-25 23:58:41,2
+719,2026-01-26 09:41:24,CRM,Indisponibilidade,P3,Resolvido,70,480,0,Engenharia,Prometheus,2026-01-26 10:51:24,2
+720,2026-01-26 09:58:21,BI/Analytics,Falha de Job,P4,Resolvido,35,720,0,Operações,Service Desk,2026-01-26 10:33:21,1
+721,2026-01-27 02:00:11,Rede/VPN,Fila/Backlog,P1,Resolvido,310,180,1,Operações,Grafana Alert,2026-01-27 07:10:11,5
+722,2026-01-27 02:01:23,ERP,Incidente de Rede,P1,Resolvido,303,180,1,Engenharia,Zabbix,2026-01-27 07:04:23,5
+723,2026-01-27 18:58:38,Email,Erro de autenticação,P3,Resolvido,69,480,0,Operações,Synthetic Monitor,2026-01-27 20:07:38,2
+724,2026-01-29 08:12:22,E-commerce,Fila/Backlog,P1,Resolvido,295,180,1,Operações,Service Desk,2026-01-29 13:07:22,5
+725,2026-01-29 12:21:14,API Gateway,Erro de autenticação,P2,Resolvido,151,240,0,Engenharia,Service Desk,2026-01-29 14:52:14,3
+726,2026-01-29 14:13:32,Data Pipeline,Incidente de Rede,P4,Resolvido,46,720,0,Operações,Service Desk,2026-01-29 14:59:32,1
+727,2026-01-29 21:29:13,Data Pipeline,Falha de Job,P2,Resolvido,161,240,0,Operações,Service Desk,2026-01-30 00:10:13,3
+728,2026-01-30 04:39:30,Rede/VPN,Incidente de Rede,P2,Resolvido,158,240,0,Operações,Prometheus,2026-01-30 07:17:30,3
+729,2026-01-30 11:12:56,Rede/VPN,Fila/Backlog,P3,Resolvido,85,480,0,Produto,Synthetic Monitor,2026-01-30 12:37:56,2
+730,2026-01-30 15:57:48,BI/Analytics,Falha de Job,P3,Aguardando fornecedor,67,480,0,Engenharia,Service Desk,,2
+731,2026-01-30 19:35:58,BI/Analytics,Erro 5xx,P3,Resolvido,69,480,0,Dados,Service Desk,2026-01-30 20:44:58,2
+732,2026-01-31 00:38:06,Data Pipeline,Erro de autenticação,P2,Em andamento,166,240,0,Operações,Grafana Alert,,3
+733,2026-01-31 05:16:44,ERP,Falha de Job,P4,Resolvido,41,720,0,Operações,Prometheus,2026-01-31 05:57:44,1
+734,2026-01-31 13:19:59,Rede/VPN,Indisponibilidade,P2,Resolvido,162,240,0,Engenharia,Zabbix,2026-01-31 16:01:59,3
+735,2026-01-31 13:31:10,BI/Analytics,Timeout,P3,Resolvido,68,480,0,Produto,Prometheus,2026-01-31 14:39:10,2
+736,2026-01-31 15:04:07,CRM,Indisponibilidade,P3,Resolvido,74,480,0,Produto,Zabbix,2026-01-31 16:18:07,2
+737,2026-01-31 18:57:04,API Gateway,Fila/Backlog,P4,Em andamento,40,720,0,Dados,Service Desk,,1
+738,2026-01-31 22:35:50,API Gateway,Erro de autenticação,P2,Resolvido,161,240,0,Engenharia,Cliente,2026-02-01 01:16:50,3
+739,2026-02-01 00:13:38,ERP,Erro de autenticação,P3,Resolvido,70,480,0,Produto,Prometheus,2026-02-01 01:23:38,2
+740,2026-02-01 04:19:59,Rede/VPN,Erro de autenticação,P1,Resolvido,306,180,1,Dados,Prometheus,2026-02-01 09:25:59,5
+741,2026-02-01 04:40:05,CRM,Erro de autenticação,P2,Resolvido,132,240,0,Operações,Service Desk,2026-02-01 06:52:05,3
+742,2026-02-02 01:07:24,Email,Erro de autenticação,P1,Resolvido,239,180,1,Dados,Zabbix,2026-02-02 05:06:24,5
+743,2026-02-02 01:52:34,Email,Erro de autenticação,P3,Cancelado,66,480,0,Engenharia,Synthetic Monitor,,2
+744,2026-02-02 11:04:23,Email,Fila/Backlog,P2,Resolvido,121,240,0,Engenharia,Grafana Alert,2026-02-02 13:05:23,3
+745,2026-02-02 12:11:25,API Gateway,Falha de Job,P3,Em andamento,79,480,0,Dados,Zabbix,,2
+746,2026-02-02 18:35:09,CRM,Fila/Backlog,P1,Resolvido,246,180,1,Engenharia,Zabbix,2026-02-02 22:41:09,5
+747,2026-02-03 03:18:46,Rede/VPN,Timeout,P4,Resolvido,45,720,0,Produto,Synthetic Monitor,2026-02-03 04:03:46,1
+748,2026-02-03 03:53:26,Email,Falha de Job,P4,Resolvido,32,720,0,Operações,Prometheus,2026-02-03 04:25:26,1
+749,2026-02-03 04:21:27,Data Pipeline,Incidente de Rede,P1,Em andamento,317,180,1,Engenharia,Service Desk,,5
+750,2026-02-03 04:25:38,BI/Analytics,Indisponibilidade,P1,Resolvido,264,180,1,Engenharia,Zabbix,2026-02-03 08:49:38,5
+751,2026-02-03 08:10:32,E-commerce,Timeout,P1,Resolvido,294,180,1,Operações,Prometheus,2026-02-03 13:04:32,5
+752,2026-02-03 13:49:03,BI/Analytics,Lentidão,P4,Resolvido,43,720,0,Engenharia,Cliente,2026-02-03 14:32:03,1
+753,2026-02-03 15:04:12,ERP,Lentidão,P2,Resolvido,137,240,0,Engenharia,Zabbix,2026-02-03 17:21:12,3
+754,2026-02-03 19:01:21,E-commerce,Falha de Job,P3,Resolvido,84,480,0,Produto,Zabbix,2026-02-03 20:25:21,2
+755,2026-02-04 03:37:27,Data Pipeline,Indisponibilidade,P3,Resolvido,86,480,0,Operações,Service Desk,2026-02-04 05:03:27,2
+756,2026-02-05 11:28:43,ERP,Falha de Job,P3,Resolvido,86,480,0,Produto,Cliente,2026-02-05 12:54:43,2
+757,2026-02-05 20:58:07,ERP,Falha de Job,P3,Resolvido,78,480,0,Operações,Prometheus,2026-02-05 22:16:07,2
+758,2026-02-06 03:08:45,ERP,Incidente de Rede,P3,Resolvido,85,480,0,Operações,Zabbix,2026-02-06 04:33:45,2
+759,2026-02-06 03:14:27,API Gateway,Timeout,P4,Em andamento,41,720,0,Produto,Synthetic Monitor,,1
+760,2026-02-06 04:24:00,Email,Falha de Job,P2,Resolvido,118,240,0,Operações,Service Desk,2026-02-06 06:22:00,3
+761,2026-02-06 16:15:06,ERP,Indisponibilidade,P4,Cancelado,39,720,0,Operações,Cliente,,1
+762,2026-02-06 23:34:54,Rede/VPN,Incidente de Rede,P1,Aguardando fornecedor,308,180,1,Engenharia,Service Desk,,5
+763,2026-02-07 01:44:37,Email,Lentidão,P3,Resolvido,63,480,0,Operações,Service Desk,2026-02-07 02:47:37,2
+764,2026-02-07 06:36:26,E-commerce,Erro 5xx,P4,Resolvido,43,720,0,Dados,Grafana Alert,2026-02-07 07:19:26,1
+765,2026-02-07 16:54:37,E-commerce,Lentidão,P3,Resolvido,77,480,0,Dados,Prometheus,2026-02-07 18:11:37,2
+766,2026-02-08 09:15:27,BI/Analytics,Erro de autenticação,P3,Resolvido,68,480,0,Engenharia,Service Desk,2026-02-08 10:23:27,2
+767,2026-02-08 11:02:42,Email,Timeout,P2,Resolvido,111,240,0,Dados,Service Desk,2026-02-08 12:53:42,3
+768,2026-02-08 12:30:38,Data Pipeline,Erro 5xx,P3,Resolvido,84,480,0,Dados,Synthetic Monitor,2026-02-08 13:54:38,2
+769,2026-02-08 15:34:05,Email,Falha de Job,P2,Resolvido,122,240,0,Operações,Service Desk,2026-02-08 17:36:05,3
+770,2026-02-08 16:56:15,ERP,Fila/Backlog,P3,Resolvido,70,480,0,Engenharia,Prometheus,2026-02-08 18:06:15,2
+771,2026-02-08 18:51:49,API Gateway,Timeout,P3,Cancelado,74,480,0,Operações,Grafana Alert,,2
+772,2026-02-08 20:01:30,Rede/VPN,Incidente de Rede,P2,Resolvido,174,240,0,Engenharia,Service Desk,2026-02-08 22:55:30,3
+773,2026-02-09 00:30:19,E-commerce,Erro de autenticação,P2,Resolvido,151,240,0,Produto,Grafana Alert,2026-02-09 03:01:19,3
+774,2026-02-09 03:50:46,Email,Erro 5xx,P2,Cancelado,120,240,0,Operações,Cliente,,3
+775,2026-02-09 07:50:22,Data Pipeline,Incidente de Rede,P2,Resolvido,170,240,0,Operações,Service Desk,2026-02-09 10:40:22,3
+776,2026-02-09 11:09:49,Email,Fila/Backlog,P2,Resolvido,122,240,0,Dados,Zabbix,2026-02-09 13:11:49,3
+777,2026-02-10 03:58:45,API Gateway,Fila/Backlog,P4,Em andamento,39,720,0,Operações,Service Desk,,1
+778,2026-02-10 08:09:50,CRM,Erro 5xx,P3,Resolvido,69,480,0,Operações,Service Desk,2026-02-10 09:18:50,2
+779,2026-02-10 11:05:39,E-commerce,Lentidão,P2,Resolvido,148,240,0,Operações,Synthetic Monitor,2026-02-10 13:33:39,3
+780,2026-02-10 15:33:07,E-commerce,Lentidão,P3,Resolvido,106,480,0,Produto,Grafana Alert,2026-02-10 17:19:07,2
+781,2026-02-10 20:22:26,Email,Lentidão,P4,Aguardando fornecedor,32,720,0,Engenharia,Service Desk,,1
+782,2026-02-10 21:07:03,ERP,Lentidão,P2,Resolvido,138,240,0,Engenharia,Grafana Alert,2026-02-10 23:25:03,3
+783,2026-02-10 21:28:14,ERP,Timeout,P2,Resolvido,138,240,0,Produto,Service Desk,2026-02-10 23:46:14,3
+784,2026-02-11 04:50:47,E-commerce,Indisponibilidade,P1,Resolvido,293,180,1,Operações,Zabbix,2026-02-11 09:43:47,5
+785,2026-02-11 11:07:46,E-commerce,Timeout,P1,Resolvido,308,180,1,Operações,Cliente,2026-02-11 16:15:46,5
+786,2026-02-11 18:20:06,Email,Incidente de Rede,P3,Resolvido,88,480,0,Produto,Synthetic Monitor,2026-02-11 19:48:06,2
+787,2026-02-12 05:39:53,API Gateway,Falha de Job,P4,Resolvido,42,720,0,Engenharia,Service Desk,2026-02-12 06:21:53,1
+788,2026-02-12 08:15:54,BI/Analytics,Erro de autenticação,P1,Em andamento,257,180,1,Engenharia,Service Desk,,5
+789,2026-02-13 06:14:58,E-commerce,Indisponibilidade,P3,Resolvido,75,480,0,Produto,Zabbix,2026-02-13 07:29:58,2
+790,2026-02-13 23:53:14,Rede/VPN,Falha de Job,P1,Resolvido,309,180,1,Engenharia,Service Desk,2026-02-14 05:02:14,5
+791,2026-02-14 09:15:56,API Gateway,Indisponibilidade,P3,Resolvido,78,480,0,Produto,Grafana Alert,2026-02-14 10:33:56,2
+792,2026-02-14 21:33:51,API Gateway,Timeout,P3,Resolvido,76,480,0,Engenharia,Service Desk,2026-02-14 22:49:51,2
+793,2026-02-15 14:33:31,BI/Analytics,Timeout,P2,Resolvido,137,240,0,Engenharia,Zabbix,2026-02-15 16:50:31,3
+794,2026-02-16 00:01:09,BI/Analytics,Lentidão,P1,Resolvido,264,180,1,Engenharia,Service Desk,2026-02-16 04:25:09,5
+795,2026-02-16 05:32:49,BI/Analytics,Timeout,P3,Resolvido,75,480,0,Engenharia,Prometheus,2026-02-16 06:47:49,2
+796,2026-02-16 07:09:43,E-commerce,Lentidão,P4,Resolvido,45,720,0,Dados,Service Desk,2026-02-16 07:54:43,1
+797,2026-02-16 17:49:43,E-commerce,Lentidão,P2,Resolvido,150,240,0,Produto,Service Desk,2026-02-16 20:19:43,3
+798,2026-02-17 02:19:23,Rede/VPN,Falha de Job,P2,Resolvido,164,240,0,Operações,Prometheus,2026-02-17 05:03:23,3
+799,2026-02-17 05:24:07,CRM,Incidente de Rede,P2,Resolvido,130,240,0,Operações,Grafana Alert,2026-02-17 07:34:07,3
+800,2026-02-17 13:01:08,Rede/VPN,Erro 5xx,P3,Aguardando fornecedor,91,480,0,Engenharia,Cliente,,2
